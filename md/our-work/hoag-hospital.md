@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/our-work/hoag-hospital/"
-agent:title: "Hoag Hospital | PCW Contracting Services"
-agent:description: "PCW portfolio entry for Hoag Hospital. Contact PCW for project-specific scope and photography."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/our-work/hoag-hospital/"
+  title: "Hoag Hospital | PCW Contracting Services"
+  description: "PCW portfolio entry for Hoag Hospital. Contact PCW for project-specific scope and photography."
+---
 
 # Hoag Hospital
 

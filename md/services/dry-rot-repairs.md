@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/services/dry-rot-repairs/"
-agent:title: "Dry Rot Repairs | Property Services | PCW Contracting Services"
-agent:description: "Dry Rot Repairs: Dry Rot Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/services/dry-rot-repairs/"
+  title: "Dry Rot Repairs | Property Services | PCW Contracting Services"
+  description: "Dry Rot Repairs: Dry Rot Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+---
 
 Property Services Division
 

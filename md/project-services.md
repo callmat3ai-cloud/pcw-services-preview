@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/project-services/"
-agent:title: "Project Services | Commercial & HOA Reconstruction | PCW Contracting Services"
-agent:description: "General contracting for large-scale reconstruction, high-rise envelope repair, podium deck waterproofing, and defect repair across Southern California."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/project-services/"
+  title: "Project Services | Commercial & HOA Reconstruction | PCW Contracting Services"
+  description: "General contracting for large-scale reconstruction, high-rise envelope repair, podium deck waterproofing, and defect repair across Southern California."
+---
 
 Large Scale Projects
 

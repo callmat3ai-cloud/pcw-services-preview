@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/testimonials/"
-agent:title: "Client References & Reviews | PCW Contracting Services"
-agent:description: "PCW Contracting Services reference verification policy. Honest board-level client references provided directly upon request during proposal and RFP reviews."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/testimonials/"
+  title: "Client References & Reviews | PCW Contracting Services"
+  description: "PCW Contracting Services reference verification policy. Honest board-level client references provided directly upon request during proposal and RFP reviews."
+---
 
 Reviews
 

@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/employment/"
-agent:title: "Employment // Send Your Resume | PCW Contracting Services"
-agent:description: "Employment inquiries for PCW Contracting Services. Email Customerservice@pcwservices.com and attach your resume in your email client. No job listings or file uploads are available on this page."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/employment/"
+  title: "Employment // Send Your Resume | PCW Contracting Services"
+  description: "Employment inquiries for PCW Contracting Services. Email Customerservice@pcwservices.com and attach your resume in your email client. No job listings or file uploads are available on this page."
+---
 
 Employment Inquiries
 

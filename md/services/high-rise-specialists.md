@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/services/high-rise-specialists/"
-agent:title: "Highrise Specialists | Project Services | PCW Contracting Services"
-agent:description: "Highrise Specialists: Highrise Specialists. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/services/high-rise-specialists/"
+  title: "Highrise Specialists | Project Services | PCW Contracting Services"
+  description: "Highrise Specialists: Highrise Specialists. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+---
 
 Project Services Division
 

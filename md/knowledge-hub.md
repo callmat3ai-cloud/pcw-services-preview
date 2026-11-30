@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/knowledge-hub/"
-agent:title: "The Knowledge Hub | Practical Construction Guides | PCW Contracting Services"
-agent:description: "The layman’s guide and resource for construction information, building envelope components, storm readiness, and practical maintenance guides."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/knowledge-hub/"
+  title: "The Knowledge Hub | Practical Construction Guides | PCW Contracting Services"
+  description: "The layman’s guide and resource for construction information, building envelope components, storm readiness, and practical maintenance guides."
+---
 
 Resources
 

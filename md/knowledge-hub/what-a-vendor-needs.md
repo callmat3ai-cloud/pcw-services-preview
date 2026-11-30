@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/knowledge-hub/what-a-vendor-needs/"
-agent:title: "What a Vendor Needs | PCW Contracting Services"
-agent:description: "Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/knowledge-hub/what-a-vendor-needs/"
+  title: "What a Vendor Needs | PCW Contracting Services"
+  description: "Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes."
+---
 
 # What a Vendor Needs
 

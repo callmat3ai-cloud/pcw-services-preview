@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/services/exterior-repairs/"
-agent:title: "Exterior Repairs | Property Services | PCW Contracting Services"
-agent:description: "Comprehensive exterior carpentry, architectural trim repair, siding repairs, and general building envelope upkeep. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/services/exterior-repairs/"
+  title: "Exterior Repairs | Property Services | PCW Contracting Services"
+  description: "Comprehensive exterior carpentry, architectural trim repair, siding repairs, and general building envelope upkeep. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+---
 
 Service Hero Header
 Property Services Division

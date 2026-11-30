@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/knowledge-hub/surviving-el-nino/"
-agent:title: "Surviving El Nino | PCW Contracting Services"
-agent:description: "Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/knowledge-hub/surviving-el-nino/"
+  title: "Surviving El Nino | PCW Contracting Services"
+  description: "Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors."
+---
 
 # Surviving El Nino
 

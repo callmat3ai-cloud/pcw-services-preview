@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/"
-agent:title: "PCW Contracting Services | Extraordinary Service. Proven Results. | Trusted Advisor Since 1989"
-agent:description: "Over 37+ years providing exceptional general contracting and specialized construction services for Southern California HOAs and commercial properties."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/"
+  title: "PCW Contracting Services | Extraordinary Service. Proven Results. | Trusted Advisor Since 1989"
+  description: "Over 37+ years providing exceptional general contracting and specialized construction services for Southern California HOAs and commercial properties."
+---
 
 Hero Background Image
 ![Finished planters and landscaped walkway](https://pcw.services/assets/images/aqua-planters-hero.webp)

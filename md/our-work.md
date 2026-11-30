@@ -1,10 +1,13 @@
-agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
-agent:method: GET
-agent:documentation: "https://pcw.services/llms.txt"
-agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-agent:url: "https://pcw.services/our-work/"
-agent:title: "Our Work & Project Capabilities | PCW Contracting Services"
-agent:description: "Explore PCW's capabilities-first portfolio across HOA & Commercial, School & Hospital, and Component Repair sectors. Approved documentation available during proposal discussions."
+---
+agent:
+  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  method: GET
+  documentation: "https://pcw.services/llms.txt"
+  instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+  url: "https://pcw.services/our-work/"
+  title: "Our Work & Project Capabilities | PCW Contracting Services"
+  description: "Explore PCW's capabilities-first portfolio across HOA & Commercial, School & Hospital, and Component Repair sectors. Approved documentation available during proposal discussions."
+---
 
 Completed Projects
 
