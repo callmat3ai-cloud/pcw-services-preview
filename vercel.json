@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</sitemap.xml>; rel=\"sitemap\", </llms.txt>; rel=\"describedby\", </.well-known/search>; rel=\"search\""
+        },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/.well-known/search", "destination": "/api/search" }
+  ]
+}

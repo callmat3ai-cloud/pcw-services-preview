@@ -1,0 +1,69 @@
+agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
+agent:method: GET
+agent:documentation: "https://pcw.services/llms.txt"
+agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+agent:url: "https://pcw.services/services/interior-repairs/"
+agent:title: "Interior Repairs | Project Services | PCW Contracting Services"
+agent:description: "Interior Repairs: Interior Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+
+Project Services Division
+
+# Interior Repairs // From Restoration to Refinement
+
+Restoration and repair services that address affected building components and return interior spaces to their original condition.
+
+![Finished recreation room](https://pcw.services/assets/images/projects/recreation-room.webp)
+**Project photo:** Interior recreation room remodel.
+
+## Scope of Work & Technical Capabilities
+
+PCW Contracting Services executes this classification under California State License #699611 with dedicated field supervision and scope accountability tailored to occupied properties.
+
+- **Water Damage Repairs** – Restoration and repair services that address affected building components and return interior spaces to their original condition.
+- **Dry Rot Repairs** – Identify and address dry rot damaged wood components to restore structural integrity.
+- **Drywall & Finishes** – Old-school craftmanship to install, repair, and finish surfaces to achieve seamless restoration.
+- **Custom Finish Carpentry** – Includes trim, moldings, cabinetry, and architectural woodwork.
+- **Flooring Options** – A wide selection of durable, attractive flooring solutions tailored to each property.
+- **Premium Painting** – Meticulous surface preparation, premium-quality materials, and professional application and protection.
+
+## Who We Serve
+
+HOA boards, property managers, and commercial asset owners across Southern California.
+
+## Process & Field Communication Approach
+
+Every project includes daily reports, weekly projections, photo documentation, site walks, and resident updates – with townhall support for HOA and large-scale apartment clients.
+
+### Service Facts
+
+Division
+Project Services
+Contractor License
+#699611 (B, C39)
+Coverage Area
+Southern California
+Experience
+Established 1989 (37+ Years)
+
+### Request an Estimate
+
+Submit your property address and requirements below and a PCW representative will follow up.
+
+Request Proposal **
+Or Call (949) 548-9969
+
+### Related Services
+
+- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
+- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
+- [Concrete Services](https://pcw.services/services/concrete/)
+- [Pool & Spa](https://pcw.services/services/pool-spa/)
+
+Ready to Discuss Your Property?
+
+## Schedule a Property Walkthrough with PCW
+
+Speak with our technical estimators regarding an upcoming RFP, property assessment, or comprehensive maintenance review.
+
+** (949) 548-9969
+Request an Estimate **

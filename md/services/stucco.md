@@ -1,0 +1,67 @@
+agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
+agent:method: GET
+agent:documentation: "https://pcw.services/llms.txt"
+agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+agent:url: "https://pcw.services/services/stucco/"
+agent:title: "Stucco | Project Services | PCW Contracting Services"
+agent:description: "Stucco: Stucco. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+
+Project Services Division
+
+# Stucco // Quality Beyond the Surface
+
+Stucco installation combines old-world craftmanship, lasting durability, and attractive finishes to enhance residential and commercial properties.
+
+![Finished stucco exterior wall](https://pcw.services/assets/images/projects/stucco.webp)
+**Project photo:** Stucco exterior wall finish.
+
+## Scope of Work & Technical Capabilities
+
+PCW Contracting Services executes this classification under California State License #699611 with dedicated field supervision and scope accountability tailored to occupied properties.
+
+- **New Stucco Applications** – Stucco installation combines old-world craftmanship, lasting durability, and attractive finishes to enhance residential and commercial properties.
+- **Stucco Repair Services** – Restoration of cracked, damaged, or deteriorating surfaces.
+- **Finish Coat Specialists** – Expertly applied finish coats with custom textures and colors to enhance architectural appeal and lasting protection.
+- **Weep Screed & Flashing** – Installation and repair of weep screeds and flashing systems to promote proper drainage, deter water intrusion, and protect the integrity of wall assemblies.
+
+## Who We Serve
+
+HOA boards, property managers, and commercial asset owners across Southern California.
+
+## Process & Field Communication Approach
+
+Every project includes daily reports, weekly projections, photo documentation, site walks, and resident updates – with townhall support for HOA and large-scale apartment clients.
+
+### Service Facts
+
+Division
+Project Services
+Contractor License
+#699611 (B, C39)
+Coverage Area
+Southern California
+Experience
+Established 1989 (37+ Years)
+
+### Request an Estimate
+
+Submit your property address and requirements below and a PCW representative will follow up.
+
+Request Proposal **
+Or Call (949) 548-9969
+
+### Related Services
+
+- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
+- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
+- [Concrete Services](https://pcw.services/services/concrete/)
+- [Pool & Spa](https://pcw.services/services/pool-spa/)
+
+Ready to Discuss Your Property?
+
+## Schedule a Property Walkthrough with PCW
+
+Speak with our technical estimators regarding an upcoming RFP, property assessment, or comprehensive maintenance review.
+
+** (949) 548-9969
+Request an Estimate **

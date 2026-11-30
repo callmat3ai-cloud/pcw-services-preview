@@ -1,0 +1,69 @@
+agent:endpoint: "https://pcw.services/.well-known/search?q={query}"
+agent:method: GET
+agent:documentation: "https://pcw.services/llms.txt"
+agent:instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
+agent:url: "https://pcw.services/services/below-grade-waterproofing/"
+agent:title: "Below Grade Waterproofing | Project Services | PCW Contracting Services"
+agent:description: "Below Grade Waterproofing: Below Grade Waterproofing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+
+Project Services Division
+
+# Below Grade Waterproofing // Lasting Protection – From the Ground Down
+
+Our certified installers ensure every waterproofing system is installed to the highest manufacturers’ standards.
+
+![Exposed planter waterproofing membrane](https://pcw.services/assets/images/projects/mirabella-planter.webp)
+**Project photo:** Planter waterproofing membrane installation.
+
+## Scope of Work & Technical Capabilities
+
+PCW Contracting Services executes this classification under California State License #699611 with dedicated field supervision and scope accountability tailored to occupied properties.
+
+- **Certified Installers** – Our certified installers ensure every waterproofing system is installed to the highest manufacturers’ standards.
+- **Excavation & Shoring** – 37-years of safe excavation and temporary shoring, when necessary, to safely access below-grade structures.
+- **Positive Side Waterproofing** – High-performance waterproofing systems that help create a protective barrier against groundwater intrusion.
+- **Negative Side Waterproofing** – Specialized material systems help control water intrusion from the interior surface side, when exterior access is limited.
+- **Drainage Systems** – Installation of effective below-grade drainage systems that collect and redirect groundwater.
+- **Extended Warranties** – We offer extended warranties that provide added confidence in the durability and protection of your property.
+
+## Who We Serve
+
+HOA boards, property managers, and commercial asset owners across Southern California.
+
+## Process & Field Communication Approach
+
+Every project includes daily reports, weekly projections, photo documentation, site walks, and resident updates – with townhall support for HOA and large-scale apartment clients.
+
+### Service Facts
+
+Division
+Project Services
+Contractor License
+#699611 (B, C39)
+Coverage Area
+Southern California
+Experience
+Established 1989 (37+ Years)
+
+### Request an Estimate
+
+Submit your property address and requirements below and a PCW representative will follow up.
+
+Request Proposal **
+Or Call (949) 548-9969
+
+### Related Services
+
+- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
+- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
+- [Concrete Services](https://pcw.services/services/concrete/)
+- [Pool & Spa](https://pcw.services/services/pool-spa/)
+
+Ready to Discuss Your Property?
+
+## Schedule a Property Walkthrough with PCW
+
+Speak with our technical estimators regarding an upcoming RFP, property assessment, or comprehensive maintenance review.
+
+** (949) 548-9969
+Request an Estimate **
