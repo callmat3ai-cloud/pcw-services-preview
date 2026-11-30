@@ -9,23 +9,35 @@ function norm(s) {
   return (s || '').toLowerCase();
 }
 
+// Whole-word match so "roofing" does not match "waterproofing".
+function hasWord(hay, term) {
+  if (!hay || !term) return false;
+  const esc = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  try {
+    return new RegExp('(^|[^a-z0-9])' + esc + '([^a-z0-9]|$)', 'i').test(hay);
+  } catch (e) {
+    return hay.includes(term);
+  }
+}
+
 function scorePage(page, q) {
-  const qn = norm(q);
+  const qn = norm(q).trim();
   const terms = qn.split(/[^a-z0-9]+/).filter(t => t.length > 2);
   if (!terms.length) return 0;
   let score = 0;
   const title = norm(page.title);
   const desc = norm(page.description || '');
-  const head = (page.headings || []).map(norm).join(' ');
+  const head = (page.headings || []).map(norm).join(' | ');
   const text = norm(page.text || '');
   for (const t of terms) {
-    if (title.includes(t)) score += 10;
-    if (head.includes(t)) score += 5;
-    if (desc.includes(t)) score += 3;
-    if (text.includes(t)) score += 1;
-    // phrase bonus
-    if (qn.length > 3 && title.includes(qn)) score += 8;
+    if (hasWord(title, t)) score += 10;
+    else if (title.startsWith(t)) score += 6;   // prefix, e.g. "roof" -> "Roofing"
+    if (hasWord(head, t)) score += 5;
+    if (hasWord(desc, t)) score += 3;
+    if (hasWord(text, t)) score += 1;
   }
+  // exact phrase bonus
+  if (qn.includes(' ') && hasWord(title, qn)) score += 8;
   return score;
 }
 
