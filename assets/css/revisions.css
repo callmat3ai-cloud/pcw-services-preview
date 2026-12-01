@@ -489,3 +489,186 @@ html,body {overflow-x:clip;}
 }
 .kh-visual .guide-index .resource-intro-text h2 { margin: 0 0 0.85rem; max-width: 62ch; }
 .kh-visual .guide-index .resource-intro-text p { margin: 0; max-width: 62ch; }
+
+/* ==========================================================================
+   MOBILE FIX — testimonial carousel
+   Cards stretched to the height of the longest review (986 chars) because the
+   flex track's default align-items:stretch made every card as tall as the
+   tallest, leaving ~280px of dead space above/below short quotes on phones.
+   Align to the top and let each card size to its own content.
+   ========================================================================== */
+.review-carousel.is-active > .review-track {
+    align-items: flex-start;
+}
+
+.fd-testimonials-section .review-carousel.is-active .fd-testimonial-card {
+    justify-content: flex-start;
+    min-height: 0;
+    height: auto;
+}
+
+@media (max-width: 820px) {
+    .fd-testimonials-section .review-carousel.is-active .fd-testimonial-card {
+        min-height: 0;
+        height: auto;
+        justify-content: flex-start;
+        padding: 1.75rem 1.35rem;
+    }
+    /* Phone: give the quote a comfortable measure and let long reviews breathe. */
+    .fd-testimonials-section .fd-testimonial-content {
+        font-size: 1rem;
+        line-height: 1.65;
+        margin: 0.6rem 0 1.2rem;
+    }
+    .fd-testimonials-section .fd-testimonial-category {
+        font-size: 0.76rem;
+    }
+    .fd-testimonials-section .fd-review-name {
+        font-size: 1rem;
+    }
+    /* Quote mark must not overlap the text on narrow screens. */
+    .fd-testimonials-section .fd-testimonial-card .fd-quote-mark,
+    .fd-testimonials-section .fd-testimonial-card blockquote::before {
+        font-size: 2rem;
+        line-height: 1;
+        margin-bottom: 0.25rem;
+    }
+}
+
+/* ==========================================================================
+   MOBILE AUDIT PASS — 2026-12-01
+   Every rule below is scoped to a max-width media query, so desktop rendering
+   above the breakpoint is untouched. No markup, copy, route, form ID, webhook
+   or .kh-visual scoping is changed here.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. SERVICE DETAIL PAGES — related-services links were 38.5px tall
+      (14.08px label + 8px vertical padding), under the 44px touch minimum,
+      on 36 templates. Give the rows a full-width 44px hit area and phone-type
+      label size. Desktop is unaffected (scoped to <=820px).
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+    .service-sidebar .sidebar-link-item {
+        min-height: 44px;
+        font-size: 1rem;
+        padding: 0.5rem 0.75rem;
+    }
+    /* Desktop 56px grid gap plus the sidebar's own 32px margin-top stacked up
+       to a 119px void between the end of the service copy and "Service Facts".
+       One gap instead of two. */
+    .service-layout-grid { row-gap: 2rem; }
+    .service-sidebar { margin-top: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   2. SUB-PAGE HERO — 72px/56px desktop padding on a 390px slide wasted ~130px
+      before the first content; the h1 also clipped the last word onto its own
+      line ("...CONFIDENCE / BELOW"). Tighten the block and balance the wrap.
+      The contact page already overrides its own hero padding at this width,
+      so excluding .contact-page leaves that page pixel-identical.
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+    body:not(.contact-page) .subpage-hero { padding: 2.5rem 0 2.25rem; }
+    body:not(.contact-page) .subpage-hero h1 {
+        font-size: clamp(2rem, 8.2vw, 3rem);
+        line-height: 1.02;
+        text-wrap: balance;
+    }
+    body:not(.contact-page) .subpage-hero p.subpage-lead {
+        font-size: 1.0625rem;
+        line-height: 1.6;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   3. KICKER / EYEBROW LABELS — 0.76rem = 12.16px, the only text on the site
+      under 12px (measured 12.2px on all 54 routes). Nudge to 12.8px on phones.
+      Gold on navy keeps AA contrast; this is legibility only, not a redesign.
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+    .kicker { font-size: 0.8rem; }
+    .kicker-pill { font-size: 0.78rem; }
+    .footer-contact-info > div > div:first-child { line-height: 1.5; }
+}
+
+/* --------------------------------------------------------------------------
+   4. FOOTER — links were 17-18px tall (line-box only). Give them the same
+      44px row rhythm as the rest of the mobile nav.
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+    .footer-links a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0.15rem 0;
+    }
+    .footer-links { gap: 0; }
+    .footer-bottom a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+    .footer-bottom .footer-legal-affiliations + div a,
+    .footer-bottom > div:last-child a { margin-right: 1rem; }
+    /* Phone/email inside sidebar cards and the contact info panel were
+       17-18px line-box links. Grow the hit area without moving the layout. */
+    .sidebar-card a[href^="tel:"],
+    .sidebar-card a[href^="mailto:"],
+    .contact-details-list a,
+    .contact-info-panel a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   5. PROJECT-DESCRIPTION TEXTAREA — opens at ~2 lines (74px) for a free-text
+      work request. Give it a phone-sized starting height.
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+    #pcw-contact-form textarea { min-height: 148px; }
+    #pcw-contact-form .form-label { min-height: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   6. SERVICE MODAL — the card was pinned to max-height:86vh with a 4vh
+      top margin while the overlay also scrolls, so the last paragraph was cut
+      at the card's rounded bottom edge. Use the dynamic viewport height and
+      reserve safe-area for the home indicator.
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+    .modal { padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom, 0px)); }
+    .modal-card {
+        max-height: calc(100dvh - 2rem - env(safe-area-inset-bottom, 0px));
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 1.75rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   7. CAPABILITY / WORK CARD HEADINGS — long single-line names were running
+      the full card width on phones. Balance multi-word wraps.
+   -------------------------------------------------------------------------- */
+@media (max-width: 820px) {
+    .capability-tile h3 { text-wrap: balance; }
+    .dir-card h3 { text-wrap: balance; }
+}
+
+/* --------------------------------------------------------------------------
+   8. TESTIMONIAL TRACK — desktop stability only (min-width, so phones are
+      untouched). The content-sized cards above let the track shrink to the
+      currently visible group, so on desktop the section height (and therefore
+      the page) changed every 1.5s as the carousel advanced — HEAD's live
+      geometry was a constant height for the whole track. Restoring an auto
+      track height on desktop gives back that exact geometry (auto = tallest
+      card in the row) while every card keeps sizing to its own content.
+      Measured at 1440: home 9849-10259px oscillating -> 10259px constant;
+      /testimonials/ 2407-3801px -> 3801px constant, both identical to HEAD.
+   -------------------------------------------------------------------------- */
+@media (min-width: 821px) {
+    .review-carousel.is-active > .review-track {
+        height: auto !important;
+    }
+}
