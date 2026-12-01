@@ -365,3 +365,127 @@ html,body {overflow-x:clip;}
   .review-carousel.is-active>.review-track{transition:none}
 }
 #institutions .image-credit{margin:1rem 0 0;font-size:.78rem;line-height:1.5;opacity:.7}
+
+/* ==========================================================================
+   KNOWLEDGE HUB — photographic hero, section feature image, image-backed CTA.
+   Scoped to the knowledge hub page only (body.kh-visual) so no other
+   subpage/gateway section changes.
+   ========================================================================== */
+.kh-visual .subpage-hero {
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.kh-visual .subpage-hero .subpage-hero-media {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 62%;
+    z-index: -2;
+    filter: saturate(1.05);
+}
+
+/* Navy scrim: keeps white heading/lead text at AA contrast over the photo. */
+.kh-visual .subpage-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(100deg, rgba(10, 25, 47, 0.94) 0%, rgba(10, 25, 47, 0.86) 46%, rgba(10, 25, 47, 0.62) 100%),
+        linear-gradient(180deg, rgba(10, 25, 47, 0.35) 0%, rgba(10, 25, 47, 0) 45%);
+}
+
+.kh-visual .subpage-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Feature image beside the guide-section intro on wide screens. */
+.kh-visual .guide-index .resource-intro {
+    max-width: none;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.kh-visual .guide-index .resource-intro > h2,
+.kh-visual .guide-index .resource-intro > p {
+    grid-column: 1;
+    max-width: 62ch;
+}
+
+.kh-visual .guide-index .resource-feature {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--revision-line);
+    box-shadow: 0 18px 40px rgba(10, 25, 47, 0.16);
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .kh-visual .guide-index .resource-intro {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+    }
+    .kh-visual .guide-index .resource-feature {
+        grid-column: 1;
+        grid-row: auto;
+        aspect-ratio: 16 / 9;
+    }
+}
+
+/* Image-backed CTA band (photo on the right, text stays on navy). */
+.kh-visual .cta-strip-section .cta-strip-media {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 46%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+    opacity: 0.42;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 38%);
+}
+
+.kh-visual .cta-strip-section .cta-strip-content {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 900px) {
+    .kh-visual .cta-strip-section .cta-strip-media {
+        width: 100%;
+        opacity: 0.22;
+    }
+}
+
+/* Keep the section heading and its paragraph together beside the feature photo. */
+.kh-visual .guide-index .resource-intro > h2,
+.kh-visual .guide-index .resource-intro > p {
+    align-self: end;
+    margin-bottom: 0;
+}
+.kh-visual .guide-index .resource-intro > h2 { margin-bottom: 0.85rem; }
+.kh-visual .guide-index .resource-intro > p:last-of-type { margin-bottom: 0; }
+
+/* Group heading + paragraph in one block so no vertical gap is introduced. */
+.kh-visual .guide-index .resource-intro {
+    align-items: center;
+}
+.kh-visual .guide-index .resource-intro-text {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+    min-width: 0;
+}
+.kh-visual .guide-index .resource-intro-text h2 { margin: 0 0 0.85rem; max-width: 62ch; }
+.kh-visual .guide-index .resource-intro-text p { margin: 0; max-width: 62ch; }
