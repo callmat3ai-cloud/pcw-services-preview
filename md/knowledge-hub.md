@@ -19,9 +19,10 @@ The layman’s guide and resource for construction information, building compone
 
 Three practical guides for HOA boards and property managers preparing for storm season: how to get ready, how to survive the surge of work orders, and what a vendor needs from you to respond quickly. Additional topics are in review and will be published once they are finalized.
 
-![El Nino Prep — conceptual editorial illustration](https://pcw.services/assets/images/illustrations/el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
-![Surviving El Nino — conceptual editorial illustration](https://pcw.services/assets/images/illustrations/surviving-el-nino.webp) Surviving El Nino Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
-![What a Vendor Needs — conceptual editorial illustration](https://pcw.services/assets/images/illustrations/what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
+![Roof inspection ahead of storm season](https://pcw.services/assets/images/projects/roof-leak.webp)
+![Scaffolding on a building during exterior work](https://pcw.services/assets/images/guides/guide-el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
+![Exterior repair work in progress on a building](https://pcw.services/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Nino Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
+![PCW Contracting Services office in Costa Mesa](https://pcw.services/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

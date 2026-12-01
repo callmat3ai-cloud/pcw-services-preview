@@ -14,7 +14,7 @@ agent:
 Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors.
 
 Read the guide
-![Surviving El Nino: Log the report, Set expectations, Update the team](https://pcw.services/assets/images/illustrations/surviving-el-nino.webp)
+![Exterior repair work in progress on a building](https://pcw.services/assets/images/guides/guide-surviving-el-nino.webp)
 Editorial illustration, not a construction detail.
 Browse all guides
 
@@ -62,8 +62,8 @@ Request an Estimate
 
 ## Related guides
 
-![El Nino Prep — conceptual editorial illustration](https://pcw.services/assets/images/illustrations/el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
-![What a Vendor Needs — conceptual editorial illustration](https://pcw.services/assets/images/illustrations/what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
+![Scaffolding on a building during exterior work](https://pcw.services/assets/images/guides/guide-el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
+![PCW Contracting Services office in Costa Mesa](https://pcw.services/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW
