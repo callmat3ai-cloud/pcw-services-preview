@@ -41,7 +41,7 @@ document.querySelectorAll('.review-carousel').forEach(grid=>{
     if(!wrap) return;
     const v=visible(); const max=Math.max(0,cards.length-v);
     index=Math.min(index,max); const i=index;
-    const step=cards.length>1 ? cards[1].offsetLeft-cards[0].offsetLeft : 0;
+    const step=cards.length>1 ? cards[1].getBoundingClientRect().left-cards[0].getBoundingClientRect().left : 0;
     wrap.style.transform='translateX(-'+(i*step)+'px)';
     if(status){ const a=Math.min(i+1,cards.length), b=Math.min(i+v,cards.length); status.textContent=a+' - '+b+' of '+cards.length; }
     fitHeight();
@@ -58,7 +58,7 @@ document.querySelectorAll('.review-carousel').forEach(grid=>{
   grid.insertAdjacentElement('afterend',controls);
   const count=controls.querySelector('.review-count');
   const originalShow=show;
-  const update=()=>{ originalShow(); count.textContent=(index+1)+'–'+Math.min(index+visible(),cards.length)+' / '+cards.length; };
+  const update=()=>{ originalShow(); const end=Math.min(index+visible(),cards.length); count.textContent=(end===index+1 ? String(end) : (index+1)+'–'+end)+' / '+cards.length; };
   controls.querySelectorAll('button').forEach((button,n)=>button.addEventListener('click',()=>{ stop(); const max=Math.max(0,cards.length-visible()); index=n===0?(index<=0?max:index-1):(index>=max?0:index+1); update(); }));
   controls.addEventListener('mouseenter',stop); controls.addEventListener('mouseleave',start); controls.addEventListener('focusin',stop); controls.addEventListener('focusout',()=>setTimeout(start,0));
   grid.classList.add('is-active');
