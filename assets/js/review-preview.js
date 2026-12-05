@@ -40,20 +40,29 @@ document.querySelectorAll('.review-carousel').forEach(grid=>{
   const show=()=>{
     if(!wrap) return;
     const v=visible(); const max=Math.max(0,cards.length-v);
-    const i=Math.min(index,max);
-    wrap.style.transform='translateX(-'+(i*(100/v))+'%)';
+    index=Math.min(index,max); const i=index;
+    const step=cards.length>1 ? cards[1].offsetLeft-cards[0].offsetLeft : 0;
+    wrap.style.transform='translateX(-'+(i*step)+'px)';
     if(status){ const a=Math.min(i+1,cards.length), b=Math.min(i+v,cards.length); status.textContent=a+' - '+b+' of '+cards.length; }
     fitHeight();
   };
 
   // Dwell: 1.5s keeps the desktop row scannable. On a phone one quote needs
   // several seconds to read, so advancing that fast cuts people off mid-sentence.
-  const dwell=()=> (window.innerWidth>=821 ? 1500 : 6500);
+  const dwell=()=> (window.innerWidth>=821 ? 6000 : 8000);
 
   const stop=()=>{ if(timer){clearInterval(timer); timer=null;} };
-  const start=()=>{ stop(); if(reduced.matches||grid.matches(':hover')||grid.contains(document.activeElement)) return; timer=setInterval(()=>{ index=(index+1)%cards.length; show(); },dwell()); };
+  const start=()=>{ stop(); if(reduced.matches||grid.matches(':hover')||grid.contains(document.activeElement)||controls.contains(document.activeElement)) return; timer=setInterval(()=>{ index=index>=Math.max(0,cards.length-visible())?0:index+1; update(); },dwell()); };
+  const controls=document.createElement('div'); controls.className='review-controls';
+  controls.innerHTML='<button type="button" aria-label="Previous testimonials">&#8592;</button><span class="review-count" aria-live="polite"></span><button type="button" aria-label="Next testimonials">&#8594;</button>';
+  grid.insertAdjacentElement('afterend',controls);
+  const count=controls.querySelector('.review-count');
+  const originalShow=show;
+  const update=()=>{ originalShow(); count.textContent=(index+1)+'–'+Math.min(index+visible(),cards.length)+' / '+cards.length; };
+  controls.querySelectorAll('button').forEach((button,n)=>button.addEventListener('click',()=>{ stop(); const max=Math.max(0,cards.length-visible()); index=n===0?(index<=0?max:index-1):(index>=max?0:index+1); update(); }));
+  controls.addEventListener('mouseenter',stop); controls.addEventListener('mouseleave',start); controls.addEventListener('focusin',stop); controls.addEventListener('focusout',()=>setTimeout(start,0));
   grid.classList.add('is-active');
-  show(); start();
+  update(); start();
 
   // Re-measure once fonts/images settle so the fitted height is accurate.
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fitHeight).catch(()=>{});
@@ -63,6 +72,6 @@ document.querySelectorAll('.review-carousel').forEach(grid=>{
   grid.addEventListener('mouseleave',()=>setTimeout(start,0));
   grid.addEventListener('focusin',stop);
   grid.addEventListener('focusout',()=>setTimeout(start,0));
-  window.addEventListener('resize',()=>{ index=0; show(); });
+  window.addEventListener('resize',()=>{ index=0; update(); start(); });
   reduced.addEventListener('change',e=>{ if(e.matches){ stop(); if(wrap)wrap.style.transform='translateX(0)'; show(); } else start(); });
 })})();

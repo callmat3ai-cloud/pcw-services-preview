@@ -672,3 +672,14 @@ html,body {overflow-x:clip;}
         height: auto !important;
     }
 }
+
+/* Review controls and requested heading accents */
+.review-controls{display:flex;justify-content:center;align-items:center;gap:1rem;margin:1.5rem auto 0}
+.review-controls button{width:48px;height:48px;border:1px solid currentColor;border-radius:50%;background:var(--revision-navy);color:#fff;font-size:1.5rem;cursor:pointer}
+.review-controls button:focus-visible{outline:3px solid var(--gold-500);outline-offset:3px}
+.review-controls .review-count{color:inherit;font-weight:700}
+.fd-testimonials-section .review-count{color:#fff}
+.fd-hero::before{background:linear-gradient(90deg,rgba(10,25,47,.65) 0%,rgba(10,25,47,.42) 42%,rgba(15,39,74,.04) 100%)}
+.about-page .subpage-hero h1 span,.employment-page .subpage-hero h1 span,.contact-page .subpage-hero h1 span{color:var(--gold-500)}
+.contact-page .contact-section .form-grid{row-gap:.85rem}
+.contact-page .contact-section .form-header{margin-bottom:1.2rem}
