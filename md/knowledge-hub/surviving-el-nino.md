@@ -5,11 +5,11 @@ agent:
   documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/knowledge-hub/surviving-el-nino/"
-  title: "Surviving El Nino | PCW Contracting Services"
+  title: "Surviving El Niño | PCW Contracting Services"
   description: "Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors."
 ---
 
-# Surviving El Nino
+# Surviving El Niño
 
 Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors.
 
@@ -37,7 +37,7 @@ A storm can produce more requests than a team can resolve at once. Set a realist
 - Agree when the vendor will report back.
 - Keep residents informed when plans change.
 
-## PCW guidance: Surviving El Nino
+## PCW guidance: Surviving El Niño
 
 1. Recognize, we are the disaster on the National News.
 2. You cannot help everyone at the same time.
@@ -47,7 +47,7 @@ A storm can produce more requests than a team can resolve at once. Set a realist
 6. Make it a social time / potluck / favorite treats.
 7. People expect immediate attention nowadays – that’s not possible.
 8. This will be an extended period of clean up and resolution.
-9. Not all reported, “the ceiling is caving in” are true. We see less than 10 in an entire El Nino.
+9. Not all reported, “the ceiling is caving in” are true. We see less than 10 in an entire El Niño.
 10. Not all “it’s leaking in the same place” are true. Up to 65% are in a different location or room.
 11. Demand frequent status communication from vendors.
 12. Remember – we are all on the same team and want to serve our clients.
@@ -62,7 +62,7 @@ Request an Estimate
 
 ## Related guides
 
-![Scaffolding on a building during exterior work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
+![Scaffolding on a building during exterior work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
 ![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
 Ready to Discuss Your Property?
 
