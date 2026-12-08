@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/water-testing/"
+  url: "https://pcwservices.com/services/water-testing/"
   title: "Water Testing | Property Services | PCW Contracting Services"
   description: "Water Testing: Water Testing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -52,10 +52,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Emergency Services](https://pcw.services/services/emergency-services/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Decking](https://pcw.services/services/decking-systems/)
-- [Dry Rot Repairs](https://pcw.services/services/dry-rot-repairs/)
+- [Emergency Services](https://pcwservices.com/services/emergency-services/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Decking](https://pcwservices.com/services/decking-systems/)
+- [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/)
 
 Ready to Discuss Your Property?
 

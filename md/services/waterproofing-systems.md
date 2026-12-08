@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/waterproofing-systems/"
+  url: "https://pcwservices.com/services/waterproofing-systems/"
   title: "Waterproofing Systems | Project Services | PCW Contracting Services"
   description: "Waterproofing Systems: Waterproofing Systems. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -15,7 +15,7 @@ Project Services Division
 
 Our certified installers ensure every waterproofing system is installed to the highest manufacturers’ standards.
 
-![Exposed planter waterproofing membrane](https://pcw.services/assets/images/projects/planter-waterproofing.webp)
+![Exposed planter waterproofing membrane](https://pcwservices.com/assets/images/projects/planter-waterproofing.webp)
 **Project photo:** Planter waterproofing membrane installation.
 
 ## Scope of Work & Technical Capabilities
@@ -57,10 +57,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
-- [Concrete Services](https://pcw.services/services/concrete/)
-- [Pool & Spa](https://pcw.services/services/pool-spa/)
-- [Aesthetic Upgrades](https://pcw.services/services/interior-remodel/)
+- [Highrise Specialists](https://pcwservices.com/services/high-rise-specialists/)
+- [Concrete Services](https://pcwservices.com/services/concrete/)
+- [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+- [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/)
 
 Ready to Discuss Your Property?
 

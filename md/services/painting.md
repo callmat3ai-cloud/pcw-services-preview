@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/painting/"
+  url: "https://pcwservices.com/services/painting/"
   title: "Painting & Waterproof Coatings | Project Services | PCW Contracting Services"
   description: "Exterior architectural coatings, waterproofing and building-envelope repair, and commercial repaint programs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
 ---
@@ -18,7 +18,7 @@ Exterior architectural coatings, waterproofing and building-envelope repair, and
 
 Service Editorial Split Layout
 Left: Main Technical Scope Content
-![Remodeled clubhouse interior](https://pcw.services/assets/images/projects/clubhouse.webp)
+![Remodeled clubhouse interior](https://pcwservices.com/assets/images/projects/clubhouse.webp)
 **Project photo:** Clubhouse interior remodel.
 
 ## Scope of Work & Technical Capabilities
@@ -74,10 +74,10 @@ Related Services Box
 
 ### Related Services
 
-- [Painting Services](https://pcw.services/services/painting-services/)
-- [Stucco](https://pcw.services/services/stucco/)
-- [Exterior Repairs](https://pcw.services/services/exterior-repairs/)
-- [Decking](https://pcw.services/services/decking/)
+- [Painting Services](https://pcwservices.com/services/painting-services/)
+- [Stucco](https://pcwservices.com/services/stucco/)
+- [Exterior Repairs](https://pcwservices.com/services/exterior-repairs/)
+- [Decking](https://pcwservices.com/services/decking/)
 
 Bottom Action Strip
 Need Clear Answers?

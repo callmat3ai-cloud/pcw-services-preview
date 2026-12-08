@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/repair-history-tracking/"
+  url: "https://pcwservices.com/services/repair-history-tracking/"
   title: "Repair-History Tracking | Property Services | PCW Contracting Services"
   description: "Structured digital documentation, GPS photo records, and unit-by-unit repair archives for property management continuity. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
 ---
@@ -72,10 +72,10 @@ Related Services Box
 
 ### Related Services
 
-- [Maintenance Programs](https://pcw.services/services/maintenance-programs/)
-- [Emergency Services](https://pcw.services/services/emergency-services/)
-- [SB 326 Repairs](https://pcw.services/services/sb-326-repairs/)
-- [Exterior Repairs](https://pcw.services/services/exterior-repairs/)
+- [Maintenance Programs](https://pcwservices.com/services/maintenance-programs/)
+- [Emergency Services](https://pcwservices.com/services/emergency-services/)
+- [SB 326 Repairs](https://pcwservices.com/services/sb-326-repairs/)
+- [Exterior Repairs](https://pcwservices.com/services/exterior-repairs/)
 
 Bottom Action Strip
 Need Clear Answers?

@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/tile-paver-systems/"
+  url: "https://pcwservices.com/services/tile-paver-systems/"
   title: "Tile, Pavers & Raised Pedestal Systems | Project Services | PCW Contracting Services"
   description: "Tile, Pavers & Raised Pedestal Systems: Tile, Pavers & Raised Pedestal Systems. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -15,7 +15,7 @@ Project Services Division
 
 Enhancing entry drives with durable architecturally appealing tile and paver systems designed to withstand vehicular traffic.
 
-![Paver installation in progress](https://pcw.services/assets/images/projects/paver.webp)
+![Paver installation in progress](https://pcwservices.com/assets/images/projects/paver.webp)
 **Work in progress:** Paver installation in progress.
 
 ## Scope of Work & Technical Capabilities
@@ -57,10 +57,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Concrete Services](https://pcw.services/services/concrete/)
-- [Pool & Spa](https://pcw.services/services/pool-spa/)
+- [Highrise Specialists](https://pcwservices.com/services/high-rise-specialists/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Concrete Services](https://pcwservices.com/services/concrete/)
+- [Pool & Spa](https://pcwservices.com/services/pool-spa/)
 
 Ready to Discuss Your Property?
 

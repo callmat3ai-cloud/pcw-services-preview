@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://pcw.services/sitemap.xml
+Sitemap: https://pcwservices.com/sitemap.xml
 
 # Content signals (https://contentsignals.org/) — usage preferences set by the site owner.
 # search=yes allows AI-powered search to surface pages; ai-input and ai-train are off.

@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/frp-systems/"
+  url: "https://pcwservices.com/services/frp-systems/"
   title: "FRP Systems | Project Services | PCW Contracting Services"
   description: "Advanced carbon and glass fiber-reinforced polymer systems for concrete beam strengthening and load reinforcement. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
 ---
@@ -18,7 +18,7 @@ Advanced carbon and glass fiber-reinforced polymer systems for concrete beam str
 
 Service Editorial Split Layout
 Left: Main Technical Scope Content
-![Concrete repair work in progress](https://pcw.services/assets/images/projects/concrete.webp)
+![Concrete repair work in progress](https://pcwservices.com/assets/images/projects/concrete.webp)
 **Work in progress:** Concrete repair work in progress.
 
 ## Scope of Work & Technical Capabilities
@@ -74,10 +74,10 @@ Related Services Box
 
 ### Related Services
 
-- [Parking Structures](https://pcw.services/services/parking-structures/)
-- [Defect Repair](https://pcw.services/services/defect-repair/)
-- [Podium Decks](https://pcw.services/services/podium-decks/)
-- [Below Grade Waterproofing](https://pcw.services/services/below-grade-waterproofing/)
+- [Parking Structures](https://pcwservices.com/services/parking-structures/)
+- [Defect Repair](https://pcwservices.com/services/defect-repair/)
+- [Podium Decks](https://pcwservices.com/services/podium-decks/)
+- [Below Grade Waterproofing](https://pcwservices.com/services/below-grade-waterproofing/)
 
 Bottom Action Strip
 Need Clear Answers?

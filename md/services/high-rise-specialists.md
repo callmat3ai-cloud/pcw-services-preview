@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/high-rise-specialists/"
+  url: "https://pcwservices.com/services/high-rise-specialists/"
   title: "Highrise Specialists | Project Services | PCW Contracting Services"
   description: "Highrise Specialists: Highrise Specialists. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -15,7 +15,7 @@ Project Services Division
 
 Safety training and swing stage certification renewed on a regular basis.
 
-![High-rise building exterior with maintenance access](https://pcw.services/assets/images/projects/high-rise.webp)
+![High-rise building exterior with maintenance access](https://pcwservices.com/assets/images/projects/high-rise.webp)
 **Work in progress:** High-rise exterior maintenance access.
 
 ## Scope of Work & Technical Capabilities
@@ -57,10 +57,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Concrete Services](https://pcw.services/services/concrete/)
-- [Pool & Spa](https://pcw.services/services/pool-spa/)
-- [Aesthetic Upgrades](https://pcw.services/services/interior-remodel/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Concrete Services](https://pcwservices.com/services/concrete/)
+- [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+- [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/)
 
 Ready to Discuss Your Property?
 

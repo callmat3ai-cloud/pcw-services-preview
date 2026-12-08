@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/project-services/"
+  url: "https://pcwservices.com/project-services/"
   title: "Project Services | Commercial & HOA Reconstruction | PCW Contracting Services"
   description: "General contracting for large-scale reconstruction, high-rise envelope repair, podium deck waterproofing, and defect repair across Southern California."
 ---
@@ -19,7 +19,7 @@ Partner Focused
 
 ## Construction Leadership for Occupied Buildings
 
-![High-rise building exterior with maintenance access](https://pcw.services/assets/images/projects/high-rise.webp)
+![High-rise building exterior with maintenance access](https://pcwservices.com/assets/images/projects/high-rise.webp)
 **Work in progress:** High-rise exterior maintenance access on an occupied building.
 Beyond technical expertise, we ensure our client’s definition of a successful project is fully realized – not just in the finished project but throughout the construction process.
 

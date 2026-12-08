@@ -3,7 +3,7 @@
 // Returns text/markdown with an Accept-Query header, per "Search for Agents".
 const index = require('./search-index.json');
 
-const BASE = index.base || 'https://pcw.services';
+const BASE = index.base || 'https://pcwservices.com';
 
 function norm(s) {
   return (s || '').toLowerCase();

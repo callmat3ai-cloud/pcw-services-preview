@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/decking-systems/"
+  url: "https://pcwservices.com/services/decking-systems/"
   title: "Decking | Property Services | PCW Contracting Services"
   description: "Decking: Decking. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -15,7 +15,7 @@ Property Services Division
 
 Our certified installers ensure every waterproofing system is installed to the highest manufacturers’ standards.
 
-![Installed wood deck](https://pcw.services/assets/images/projects/deck.webp)
+![Installed wood deck](https://pcwservices.com/assets/images/projects/deck.webp)
 **Project photo:** Wood deck installation.
 
 ## Scope of Work & Technical Capabilities
@@ -57,10 +57,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Emergency Services](https://pcw.services/services/emergency-services/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Dry Rot Repairs](https://pcw.services/services/dry-rot-repairs/)
-- [Below Grade Waterproofing](https://pcw.services/services/below-grade-waterproofing/)
+- [Emergency Services](https://pcwservices.com/services/emergency-services/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/)
+- [Below Grade Waterproofing](https://pcwservices.com/services/below-grade-waterproofing/)
 
 Ready to Discuss Your Property?
 

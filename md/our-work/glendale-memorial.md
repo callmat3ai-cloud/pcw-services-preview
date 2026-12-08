@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/our-work/glendale-memorial/"
+  url: "https://pcwservices.com/our-work/glendale-memorial/"
   title: "Glendale Memorial | PCW Contracting Services"
   description: "PCW portfolio entry for Glendale Memorial. Contact PCW for project-specific scope and photography."
 ---
@@ -15,7 +15,7 @@ A hospital entry in PCW's completed-project portfolio.
 
 Project-specific photographs and a detailed scope are not available in this online portfolio. Contact PCW for information about this project.
 
-![Representative hospital image, not Glendale Memorial](https://pcw.services/assets/images/illustrations/glendale-memorial.webp)
+![Representative hospital image, not Glendale Memorial](https://pcwservices.com/assets/images/illustrations/glendale-memorial.webp)
 Representative image. Not a photograph or rendering of Glendale Memorial.
 
 ## What this listing confirms
