@@ -6,7 +6,10 @@ const index = require('./search-index.json');
 const BASE = index.base || 'https://pcwservices.com';
 
 function norm(s) {
-  return (s || '').toLowerCase();
+  // Fold diacritics so a query for "El Nino" and "El Ni\u00f1o" behave the same:
+  // the tokenizer below splits on [^a-z0-9], so an un-folded "\u00f1" produced no
+  // searchable terms at all and the correctly-spelled title was unfindable.
+  return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
 // Whole-word match so "roofing" does not match "waterproofing".
