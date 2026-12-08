@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/concrete-fences/"
+  url: "https://pcwservices.com/services/concrete-fences/"
   title: "Concrete Fences | Property Services | PCW Contracting Services"
   description: "Structural stabilization, panel realignment, footing repair, and aesthetic refurbishment for precast concrete fencing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
 ---
@@ -18,7 +18,7 @@ Structural stabilization, panel realignment, footing repair, and aesthetic refur
 
 Service Editorial Split Layout
 Left: Main Technical Scope Content
-![Block wall footing under construction](https://pcw.services/assets/images/projects/block-wall.webp)
+![Block wall footing under construction](https://pcwservices.com/assets/images/projects/block-wall.webp)
 **Work in progress:** Block wall footing and installation in progress.
 
 ## Scope of Work & Technical Capabilities
@@ -74,10 +74,10 @@ Related Services Box
 
 ### Related Services
 
-- [Block Walls](https://pcw.services/services/block-walls/)
-- [Parking Structures](https://pcw.services/services/parking-structures/)
-- [Common Area Components](https://pcw.services/services/common-area-components/)
-- [Exterior Repairs](https://pcw.services/services/exterior-repairs/)
+- [Block Walls](https://pcwservices.com/services/block-walls/)
+- [Parking Structures](https://pcwservices.com/services/parking-structures/)
+- [Common Area Components](https://pcwservices.com/services/common-area-components/)
+- [Exterior Repairs](https://pcwservices.com/services/exterior-repairs/)
 
 Bottom Action Strip
 Need Clear Answers?

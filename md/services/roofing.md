@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/roofing/"
+  url: "https://pcwservices.com/services/roofing/"
   title: "Roofing | Project Services | PCW Contracting Services"
   description: "Roofing: Roofing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -15,7 +15,7 @@ Project Services Division
 
 37-year history of proven results in identifying and repairing roof related water intrusion.
 
-![Roof membrane installation in progress](https://pcw.services/assets/images/projects/roof.webp)
+![Roof membrane installation in progress](https://pcwservices.com/assets/images/projects/roof.webp)
 **Work in progress:** Roof membrane installation in progress.
 
 ## Scope of Work & Technical Capabilities
@@ -56,10 +56,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Concrete Services](https://pcw.services/services/concrete/)
-- [Pool & Spa](https://pcw.services/services/pool-spa/)
+- [Highrise Specialists](https://pcwservices.com/services/high-rise-specialists/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Concrete Services](https://pcwservices.com/services/concrete/)
+- [Pool & Spa](https://pcwservices.com/services/pool-spa/)
 
 Ready to Discuss Your Property?
 

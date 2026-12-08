@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/about/"
+  url: "https://pcwservices.com/about/"
   title: "About PCW Contracting Services | 37+ Years General Contractor"
   description: "Learn about PCW Contracting Services. Established in 1989 (over 37+ years), licensed General Building and Roofing Contractor #699611 serving Southern California."
 ---
@@ -19,7 +19,7 @@ Why Choose PCW
 
 ## The 12 Reasons Boards Choose PCW
 
-![PCW Contracting Services office exterior](https://pcw.services/assets/images/projects/office-exterior.webp)
+![PCW Contracting Services office exterior](https://pcwservices.com/assets/images/projects/office-exterior.webp)
 **Project photo:** PCW Contracting Services office exterior.
 01
 

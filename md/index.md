@@ -1,16 +1,16 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/"
+  url: "https://pcwservices.com/"
   title: "PCW Contracting Services | Extraordinary Service. Proven Results. | Trusted Advisor Since 1989"
   description: "Over 37+ years providing exceptional general contracting and specialized construction services for Southern California HOAs and commercial properties."
 ---
 
 Hero Background Image
-![Finished planters and landscaped walkway](https://pcw.services/assets/images/aqua-planters-hero.webp)
+![Finished planters and landscaped walkway](https://pcwservices.com/assets/images/aqua-planters-hero.webp)
 Commercial & HOA Reconstruction Specialists
 
 # Extraordinary Service. Proven Results.
@@ -34,7 +34,7 @@ Top Wave Divider
 
 At our core we are PROBLEM SOLVERS that offer construction services.
 
-![PCW Contracting Services building exterior](https://pcw.services/assets/images/pcw-office-exterior.webp)
+![PCW Contracting Services building exterior](https://pcwservices.com/assets/images/pcw-office-exterior.webp)
 37+
 Years Of
 
@@ -105,7 +105,7 @@ Bottom Wave Divider
 
 Explore PCW’s project listings, work-in-progress photography, and service capabilities.
 
-![Shoreline Gateway building exterior](https://pcw.services/assets/images/shoreline-gateway.webp)
+![Shoreline Gateway building exterior](https://pcwservices.com/assets/images/shoreline-gateway.webp)
 
 ### Shoreline Gateway
 
@@ -114,7 +114,7 @@ Exterior deck and railing project.
 Shoreline Gateway building exterior.
 
 Explore work
-![Harbor Place Tower building exterior](https://pcw.services/assets/images/harbor-place-tower.webp)
+![Harbor Place Tower building exterior](https://pcwservices.com/assets/images/harbor-place-tower.webp)
 
 ### Harbor Place Tower
 
@@ -123,7 +123,7 @@ High-rise exterior wall coating project.
 Harbor Place Tower building exterior.
 
 Explore work
-![Deck surface and perimeter walls](https://pcw.services/assets/images/deck-installation.webp)
+![Deck surface and perimeter walls](https://pcwservices.com/assets/images/deck-installation.webp)
 
 ### Repair & Maintenance
 
@@ -231,9 +231,9 @@ View all Property Services
 
 The layman’s guide and resource for construction information, building components, and practical guides.
 
-![Scaffolding on a building during exterior work](https://pcw.services/assets/images/guides/guide-el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
-![Exterior repair work in progress on a building](https://pcw.services/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Nino Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
-![PCW Contracting Services office in Costa Mesa](https://pcw.services/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
+![Scaffolding on a building during exterior work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
+![Exterior repair work in progress on a building](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Nino Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
+![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
 View All Guides
 
 ## Let’s Discuss Your Project // Request an Estimate

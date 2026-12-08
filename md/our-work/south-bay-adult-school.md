@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/our-work/south-bay-adult-school/"
+  url: "https://pcwservices.com/our-work/south-bay-adult-school/"
   title: "South Bay Adult School | PCW Contracting Services"
   description: "PCW portfolio entry for South Bay Adult School. Contact PCW for project-specific scope and photography."
 ---
@@ -15,7 +15,7 @@ A school entry in PCW's completed-project portfolio.
 
 Project-specific photographs and a detailed scope are not available in this online portfolio. Contact PCW for information about this project.
 
-![Representative school image, not South Bay Adult School](https://pcw.services/assets/images/illustrations/south-bay-adult-school.webp)
+![Representative school image, not South Bay Adult School](https://pcwservices.com/assets/images/illustrations/south-bay-adult-school.webp)
 Representative image. Not a photograph or rendering of South Bay Adult School.
 
 ## What this listing confirms

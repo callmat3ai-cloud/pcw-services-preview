@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/windows-doors/"
+  url: "https://pcwservices.com/services/windows-doors/"
   title: "Windows & Doors | Property Services | PCW Contracting Services"
   description: "Windows & Doors: Windows & Doors. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -15,7 +15,7 @@ Property Services Division
 
 Wide variety of professional replacement solutions and assembly systems.
 
-![Exterior siding repair in progress](https://pcw.services/assets/images/projects/siding.webp)
+![Exterior siding repair in progress](https://pcwservices.com/assets/images/projects/siding.webp)
 **Work in progress:** Exterior siding repair in progress.
 
 ## Scope of Work & Technical Capabilities
@@ -55,10 +55,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Emergency Services](https://pcw.services/services/emergency-services/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Decking](https://pcw.services/services/decking-systems/)
-- [Dry Rot Repairs](https://pcw.services/services/dry-rot-repairs/)
+- [Emergency Services](https://pcwservices.com/services/emergency-services/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Decking](https://pcwservices.com/services/decking-systems/)
+- [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/)
 
 Ready to Discuss Your Property?
 

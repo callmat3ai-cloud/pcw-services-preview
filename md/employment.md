@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/employment/"
+  url: "https://pcwservices.com/employment/"
   title: "Employment // Send Your Resume | PCW Contracting Services"
   description: "Employment inquiries for PCW Contracting Services. Email Customerservice@pcwservices.com and attach your resume in your email client. No job listings or file uploads are available on this page."
 ---
@@ -31,7 +31,7 @@ Use the public address [Customerservice@pcwservices.com](mailto:Customerservice@
 
 This page does not accept file uploads and does not list current job openings. Email is the only application channel described here.
 
-For project work or estimates, use the [contact page](https://pcw.services/contact/) instead.
+For project work or estimates, use the [contact page](https://pcwservices.com/contact/) instead.
 
 Send an Employment Inquiry
 

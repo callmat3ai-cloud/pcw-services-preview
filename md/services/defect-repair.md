@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/defect-repair/"
+  url: "https://pcwservices.com/services/defect-repair/"
   title: "Defect Repair | Project Services | PCW Contracting Services"
   description: "Reconstruction and physical repair of building envelope, structural, and waterproofing defects for community associations. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
 ---
@@ -18,7 +18,7 @@ Reconstruction and physical repair of building envelope, structural, and waterpr
 
 Service Editorial Split Layout
 Left: Main Technical Scope Content
-![Concrete repair work in progress](https://pcw.services/assets/images/projects/concrete.webp)
+![Concrete repair work in progress](https://pcwservices.com/assets/images/projects/concrete.webp)
 **Work in progress:** Concrete repair work in progress.
 
 ## Scope of Work & Technical Capabilities
@@ -74,10 +74,10 @@ Related Services Box
 
 ### Related Services
 
-- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
-- [Dry Rot Repairs](https://pcw.services/services/dry-rot-repair/)
-- [Podium Decks](https://pcw.services/services/podium-decks/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
+- [Highrise Specialists](https://pcwservices.com/services/high-rise-specialists/)
+- [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repair/)
+- [Podium Decks](https://pcwservices.com/services/podium-decks/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 
 Bottom Action Strip
 Need Clear Answers?

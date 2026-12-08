@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/property-services/"
+  url: "https://pcwservices.com/property-services/"
   title: "Property Services | HOA & Commercial Component Maintenance | PCW Contracting Services"
   description: "Proactive building envelope maintenance, SB 326 repairs, leak investigations, and recurring exterior care for Southern California community managers."
 ---
@@ -19,7 +19,7 @@ Long Term Relationships
 
 ## Preserving Building Envelopes & Reserve Assets
 
-![Installed wood deck](https://pcw.services/assets/images/projects/deck.webp)
+![Installed wood deck](https://pcwservices.com/assets/images/projects/deck.webp)
 **Project photo:** Wood deck installation.
 Our core responsibility is to contribute to our client’s success and provide on-going and lasting construction services.
 

@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/painting-services/"
+  url: "https://pcwservices.com/services/painting-services/"
   title: "Painting Services | Property Services | PCW Contracting Services"
   description: "Ongoing maintenance painting, curb marking, iron railing refinishing, and common area repaint maintenance. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
 ---
@@ -18,7 +18,7 @@ Ongoing maintenance painting, curb marking, iron railing refinishing, and common
 
 Service Editorial Split Layout
 Left: Main Technical Scope Content
-![Remodeled clubhouse interior](https://pcw.services/assets/images/projects/clubhouse.webp)
+![Remodeled clubhouse interior](https://pcwservices.com/assets/images/projects/clubhouse.webp)
 **Project photo:** Clubhouse interior remodel.
 
 ## Scope of Work & Technical Capabilities
@@ -74,10 +74,10 @@ Related Services Box
 
 ### Related Services
 
-- [Painting & Waterproof Coatings](https://pcw.services/services/painting/)
-- [Stucco](https://pcw.services/services/stucco/)
-- [Concrete Fences](https://pcw.services/services/concrete-fences/)
-- [Exterior Repairs](https://pcw.services/services/exterior-repairs/)
+- [Painting & Waterproof Coatings](https://pcwservices.com/services/painting/)
+- [Stucco](https://pcwservices.com/services/stucco/)
+- [Concrete Fences](https://pcwservices.com/services/concrete-fences/)
+- [Exterior Repairs](https://pcwservices.com/services/exterior-repairs/)
 
 Bottom Action Strip
 Need Clear Answers?

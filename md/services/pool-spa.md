@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/pool-spa/"
+  url: "https://pcwservices.com/services/pool-spa/"
   title: "Pool & Spa | Project Services | PCW Contracting Services"
   description: "Pool & Spa: Pool & Spa. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
 ---
@@ -15,7 +15,7 @@ Project Services Division
 
 Delivering quality craftmanship, lasting durability, and customized designs to enhance property value and enjoyment.
 
-![Pool and spa recreation area](https://pcw.services/assets/images/projects/pool-spa.webp)
+![Pool and spa recreation area](https://pcwservices.com/assets/images/projects/pool-spa.webp)
 **Project photo:** Rooftop pool and spa amenity area.
 
 ## Scope of Work & Technical Capabilities
@@ -57,10 +57,10 @@ Or Call (949) 548-9969
 
 ### Related Services
 
-- [Highrise Specialists](https://pcw.services/services/high-rise-specialists/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Concrete Services](https://pcw.services/services/concrete/)
-- [Aesthetic Upgrades](https://pcw.services/services/interior-remodel/)
+- [Highrise Specialists](https://pcwservices.com/services/high-rise-specialists/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Concrete Services](https://pcwservices.com/services/concrete/)
+- [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/)
 
 Ready to Discuss Your Property?
 

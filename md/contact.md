@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/contact/"
+  url: "https://pcwservices.com/contact/"
   title: "Contact PCW Contracting Services | Request an Itemized Estimate"
   description: "Contact PCW Contracting Services. Submit an estimate request or schedule a property walkthrough in Costa Mesa and Southern California. Call (949) 548-9969."
 ---

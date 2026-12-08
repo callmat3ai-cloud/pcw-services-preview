@@ -1,10 +1,10 @@
 ---
 agent:
-  endpoint: "https://pcw.services/.well-known/search?q={query}"
+  endpoint: "https://pcwservices.com/.well-known/search?q={query}"
   method: GET
-  documentation: "https://pcw.services/llms.txt"
+  documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
-  url: "https://pcw.services/services/flashing/"
+  url: "https://pcwservices.com/services/flashing/"
   title: "Flashing | Property Services | PCW Contracting Services"
   description: "Installation and replacement of sheet metal flashings, roof-to-wall transitions, deck edge metal, and drip caps. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
 ---
@@ -72,10 +72,10 @@ Related Services Box
 
 ### Related Services
 
-- [Roofs](https://pcw.services/services/roofs-gutters/)
-- [Waterproofing Systems](https://pcw.services/services/waterproofing-systems/)
-- [Decking](https://pcw.services/services/decking/)
-- [Stucco](https://pcw.services/services/stucco/)
+- [Roofs](https://pcwservices.com/services/roofs-gutters/)
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
+- [Decking](https://pcwservices.com/services/decking/)
+- [Stucco](https://pcwservices.com/services/stucco/)
 
 Bottom Action Strip
 Need Clear Answers?
