@@ -20,8 +20,8 @@
 - [Knowledge Hub](https://pcwservices.com/knowledge-hub/): Knowledge hub index with three approved construction guides.
 
 ## Approved guides
-- [El Nino Prep](https://pcwservices.com/knowledge-hub/el-nino-prep/): Preparing a property and office for storm-season work orders.
-- [Surviving El Nino](https://pcwservices.com/knowledge-hub/surviving-el-nino/): Managing inspections, tarps, and communication during storm season.
+- [El Niño Prep](https://pcwservices.com/knowledge-hub/el-nino-prep/): Preparing a property and office for storm-season work orders.
+- [Surviving El Niño](https://pcwservices.com/knowledge-hub/surviving-el-nino/): Managing inspections, tarps, and communication during storm season.
 - [What A Vendor Needs](https://pcwservices.com/knowledge-hub/what-a-vendor-needs/): Information to provide a vendor before emergency repair work.
 
 ## Project listings

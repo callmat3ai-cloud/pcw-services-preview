@@ -57,8 +57,8 @@ Request an Estimate
 
 ## Related guides
 
-![Scaffolding on a building during exterior work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Nino Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
-![Exterior repair work in progress on a building](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Nino Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
+![Scaffolding on a building during exterior work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
+![Exterior repair work in progress on a building](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW
