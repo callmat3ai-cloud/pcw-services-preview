@@ -706,3 +706,16 @@ html,body {overflow-x:clip;}
 .work-order-template {margin:1.75rem 0;border:1px solid var(--revision-line);border-radius:8px;overflow:hidden;background:var(--revision-light);}
 .work-order-template .template-head {padding:.75rem 1rem;background:var(--revision-navy);color:var(--revision-white);font-weight:700;font-size:.9375rem;letter-spacing:.01em;}
 .work-order-template pre {margin:0;padding:1.25rem;white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9375rem;line-height:1.8;color:var(--revision-navy);}
+
+/* --- In-article links -------------------------------------------------------
+   The document's inline links (NOAA CPC, Drought.gov, USGS, service pages,
+   cross-guide links, the request form) rendered in the same colour as the body
+   copy with no underline, so every one of them read as plain prose. Give them
+   the brand blue plus an underline — colour alone is not enough of a cue, and
+   the underline also keeps WCAG 1.4.1 satisfied if the colour is ever changed.
+   (.btn is excluded so the Request-an-Estimate button keeps its own treatment.) */
+.guide-article p a:not(.btn),
+.guide-article li a:not(.btn),
+.guide-article .work-order-template a:not(.btn) {color:var(--revision-blue);text-decoration:underline;text-underline-offset:3px;font-weight:500;}
+.guide-article p a:not(.btn):hover,
+.guide-article li a:not(.btn):hover {color:var(--revision-navy);}
