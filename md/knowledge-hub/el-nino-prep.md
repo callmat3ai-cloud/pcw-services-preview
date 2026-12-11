@@ -14,17 +14,16 @@ agent:
 A strong El Niño can bring a tenfold or greater increase in work orders for HOA and property management offices in Southern California. Prepare now: stock up on office supplies, get emergency pre-approval limits and tarp authority in writing, and choose one trusted repair vendor before the first storm.
 
 Read the guide
-![Scaffolding on a building during exterior work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp)
-Scaffolding on a building during exterior repair work.
+![Scaffolding on a multi-story building during exterior repair work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp)
 Browse all guides
 
 ## What NOAA is forecasting for winter 2026–27
 
-NOAA’s Climate Prediction Center has an El Niño Advisory in effect. Its November 12, 2026 update expects El Niño to keep strengthening before it weakens in early 2027, with about a 60% chance of a historic event — one exceeding previous El Niños dating back to 1950 (NOAA CPC).
+NOAA’s Climate Prediction Center has an El Niño Advisory in effect. Its November 12, 2026 update expects El Niño to keep strengthening before it weakens in early 2027, with about a 60% chance of a historic event — stronger than any on record since 1950 ([NOAA CPC](https://pcwservices.comhttps://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)).
 
-For Southern California, NOAA’s drought outlook rates the risk of flooding from December through March as much higher than normal, and notes that heavy precipitation during very strong El Niños tends to arrive in large quantities over short periods (Drought.gov).
+For Southern California, NOAA’s drought outlook rates flood risk from December through March as much higher than normal, and notes that heavy-precipitation events that lead to flooding are more likely during very strong El Niños ([Drought.gov](https://pcwservices.comhttps://www.drought.gov/sector-outlooks/southern-california-drought-early-warning-outlook-december-3-2026)).
 
-A strong El Niño raises the odds of a wet winter; it does not guarantee one. The 2015–16 “Godzilla” El Niño was an exception — Southern California received near to slightly below-normal precipitation, and far less rain than during the two previous big El Niños (Drought.gov; USGS). Plan for the surge anyway: the cost of being ready is small next to the cost of being caught short.
+A strong El Niño raises the odds of a wet winter; it does not guarantee one. The 2015–16 “Godzilla” El Niño left Southern California drier than normal ([USGS](https://pcwservices.comhttps://www.usgs.gov/programs/climate-adaptation-science-centers/regional-super-el-nino-impacts-southwest-us)). Plan for the surge anyway: the cost of being ready is small next to the cost of being caught short.
 
 ## Prepare your office before the storms
 
@@ -33,7 +32,6 @@ Preparation is as much about information and decisions as it is about the buildi
 - Set up your office and yourself for a tenfold or greater increase in work orders and requests.
 - Stock extra common office supplies: paper, ink and toner.
 - Keep a current emergency contact list, with primary and alternate contacts for each property.
-- Keep every work order and follow-up in one log.
 - Decide who receives reports and who can authorize a response when the usual contact is unavailable.
 
 ## Agree on approval authority before the first leak
@@ -48,7 +46,6 @@ A spending limit is the association’s decision. It is not a standard price or 
 
 ## Keep safety separate from urgency
 
-- Never ask residents or office staff to go on roofs or attempt temporary repairs.
 - Tarping is a two-person job. It cannot be done at night or in unsafe conditions such as high wind or slippery roofs.
 - Log each report, tell the caller the next step, and keep temporary protection (a tarp) separate from the assessment and permanent repair that may follow.
 
@@ -56,49 +53,20 @@ A spending limit is the association’s decision. It is not a standard price or 
 
 Collecting multiple bids for leaks does not work during El Niño: every vendor is overloaded, and the bidding itself delays the response. Choose one trusted vendor in advance, then track its response times and success rate. Demand frequent status updates. PCW provides [24/7 emergency services](https://pcwservices.com/services/emergency-services/) for HOA and commercial properties across Orange County and Southern California.
 
-## What to expect during the surge
+## When the storms arrive
 
-### Set expectations
-
-- Recognize that during a strong El Niño, we will be the disaster on the national news.
-- No one can help everyone at the same time.
-- Inspections, tarps, estimates, approvals and repairs all take time.
-- Residents expect immediate attention; that is not possible in a storm surge.
-- This will be an extended period of cleanup and resolution.
-
-### Triage reports carefully
-
-In PCW’s experience across past El Niño seasons:
-
-- Not every “the ceiling is caving in” report is accurate. PCW sees fewer than 10 actual cases in an entire El Niño season.
-- Not every “it{AP}s leaking in the same place” report is accurate. Up to 65% turn out to be in a different location or room.
-
-### Look after your staff
-
-- Let staff know it’s OK to raise their hand when they are overwhelmed.
-- Schedule regular lunch breaks to decompress, and make them social: a potluck or favorite treats.
-- Remember that we are all on the same team and want to serve our clients.
+Expect more reports than any team can resolve at once, and expect many to be less precise than they sound. For how to triage leak reports, keep residents informed and support your staff, see [what to expect once the storms arrive](https://pcwservices.com/knowledge-hub/surviving-el-nino/).
 
 ## What a vendor needs from you
 
-Send this with every work order. Complete information gets a crew to the right place faster.
-
-- ☐ Correct contact information, including an email and an alternate phone number
-- ☐ A description of the problem — the more detail, the better
-- ☐ Whether tarping and emergency repairs are approved for this association
-- ☐ The association’s pre-approval limit
-- ☐ The gate access code
-- ☐ Any other notes that might help
-
-Provide the information above, and we’ll take it from there.
+Complete information gets a crew to the right place faster. Before the first storm, share [What a Vendor Needs](https://pcwservices.com/knowledge-hub/what-a-vendor-needs/) with everyone who submits work orders.
 
 ## El Niño planning checklist
 
 - ☐ Primary and alternate contacts confirmed for every property
-- ☐ Emergency pre-approval limit set for each association (PCW recommends $1,500 or more)
+- ☐ Emergency pre-approval limit agreed and recorded for each association (PCW recommends $1,500 or more)
 - ☐ Tarp and emergency response authority recorded in writing
 - ☐ One trusted response vendor chosen
-- ☐ A single log set up for work orders and follow-ups
 - ☐ Extra office supplies on hand
 - ☐ Staff briefed on what to expect and how to escalate
 
@@ -114,7 +82,7 @@ The limit is the association’s decision. PCW recommends at least $1,500, plus 
 
 ### Can roof tarps be installed at night or during a storm?
 
-No. Tarping is a two-person job and cannot be done safely at night or in high wind or on slippery roofs. Residents and office staff should never go on roofs or attempt temporary repairs.
+No. Tarping is a two-person job and cannot be done safely at night or in high wind or on slippery roofs.
 
 ### Should an HOA get multiple bids for leak repairs during El Niño?
 
@@ -122,18 +90,14 @@ In PCW’s experience, collecting multiple bids for leaks does not work during E
 
 ## Get your properties ready with PCW
 
-Share the property, the reported condition and the decision you need help with. PCW can walk the site and discuss [roofing](https://pcwservices.com/services/roofing/), [waterproofing](https://pcwservices.com/services/waterproofing-systems/) or [emergency response](https://pcwservices.com/services/emergency-services/) before the storms arrive.
+Share the property, the reported condition and the decision you need help with. PCW can walk the site and discuss [roofing](https://pcwservices.com/services/roofing/), [waterproofing](https://pcwservices.com/services/waterproofing-systems/) or [emergency response](https://pcwservices.com/services/emergency-services/) before the storms arrive. [Request an Estimate](https://pcwservices.com/contact/)
 
-## Discuss your property with PCW
-
-Share the property, the reported condition, and the decision you need help making. PCW can discuss the relevant service and next steps.
-
-Request an Estimate
+General planning information, not a property assessment, installation instruction, legal opinion or determination of insurance coverage. Ask a qualified professional about your property’s specific conditions. Forecast information is current as of November 12, 2026 and is updated monthly by NOAA.
 
 ## Related guides
 
-![Exterior repair work in progress on a building](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
-![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes. Read Guide
+![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
+![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs The details every work order needs, plus two extras for emergencies, with a copy-and-paste template. Read Guide
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW
