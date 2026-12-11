@@ -17,6 +17,8 @@ Read the guide
 ![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp)
 Browse all guides
 
+Getting ready before the storms? Start with [El Niño Prep for HOA Boards and Property Managers](https://pcwservices.com/knowledge-hub/el-nino-prep/).
+
 ## Set realistic expectations
 
 - Recognize that during a strong El Niño, we will be the disaster on the national news.
