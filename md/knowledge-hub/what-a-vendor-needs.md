@@ -5,60 +5,93 @@ agent:
   documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/knowledge-hub/what-a-vendor-needs/"
-  title: "What a Vendor Needs | PCW Contracting Services"
-  description: "Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes."
+  title: "What a Vendor Needs: HOA Work Order Checklist | PCW"
+  description: "What HOA boards and property managers should include in every work order, plus the extra details for emergency requests and a copy-and-paste template."
 ---
 
-# What a Vendor Needs
+# What a Vendor Needs: The Work Order Checklist for HOAs and Property Managers
 
-Correct contact information, problem description, tarp and emergency repair approvals, pre-approval limits, and gate access codes.
+A complete work order lets a vendor act on the first contact. Every missing detail means a follow-up call before work can start, and during a storm those calls stack up. Send the items below with every request, add the two emergency items when it is urgent, and we’ll take it from there.
 
 Read the guide
 ![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp)
-Editorial illustration, not a construction detail.
 Browse all guides
+
+## What every work order needs
+
+- ☐ Correct contact information: who reported the issue, and the management contact who can authorize the work, with an email and an alternate phone number if available
+- ☐ The property and location: association name, address and unit
+- ☐ A description of the problem: what was seen, where and when. The more information, the better
+- ☐ Access details: the gate access code (sent securely) and any special instructions or resident coordination
+- ☐ Any other notes that might help: they speed up the process
+
+## For emergency and storm requests, also include
+
+- ☐ Approval status: whether tarping and emergency repairs are approved for this association
+- ☐ The pre-approval limit: work this out with a trusted vendor before storm season ([how to set one](https://pcwservices.com/knowledge-hub/el-nino-prep/))
 
 ## Start with the right property and person
 
-Provide the property or association name, the affected address or unit, and a person who can answer questions. Include an email address and an alternate phone number when available. Distinguish the resident reporting the issue from the management contact authorizing the work.
+Give the property or association name, the affected address or unit, and a person who can answer questions. Separate the resident reporting the issue from the management contact authorizing the work, so the vendor knows who to call for access and who to call for approval.
 
 ## Describe observations, not a diagnosis
 
-Explain what was seen, where it was seen, and when it occurred. Photographs and a marked map can make the location easier to find. Say whether the condition is ongoing or intermittent and identify previous work that may be relevant, without assuming it establishes the cause.
+Explain what was seen, where it was seen and when it occurred. Photos and a marked site map make the location easier to find. Say whether the condition is ongoing or intermittent, and mention any earlier work in that area, without assuming it caused the problem.
 
 ## Make access and authority clear
 
-State whether inspection, tarping, or emergency repair is authorized and identify any preapproval limit. Give the vendor a secure way to receive gate codes and special access instructions; do not put them in publicly shared notices. Confirm any appointment or resident coordination needed before arrival.
+State whether inspection, tarping or emergency repair is authorized, and any pre-approval limit. Send gate codes and special access instructions through a secure channel, never in notices shared with residents. Confirm any appointment or resident coordination needed before the crew arrives.
 
-## Planning checklist
+## Copy-and-paste work order template
 
-- Property and affected address.
-- Resident and management contacts.
-- Description, photographs, and relevant history.
-- Secure access instructions and approval limits.
+```
+Property / association:
+Address and unit:
+Reported by (name, phone):
+Management contact (name, email, alternate phone):
+What was seen, where and when:
+Ongoing or intermittent:
+Photos attached: yes / no
+Earlier work in this area:
+Access notes and gate code: (send securely)
+Other notes:
 
-## PCW guidance: What a Vendor Needs
+EMERGENCY REQUESTS ONLY
+Tarping approved: yes / no
+Emergency repairs approved: yes / no
+Pre-approval limit: $
+```
 
-1. Correct Contact information including an email and alternate phone number if available.
-2. Description of the problem – the more information the better.
-3. Let us know if tarping and emergency repairs are approved for each Association.
-4. The pre-approval limit – work with a trusted vendor on this one.
-5. Gate access code.
-6. Any other notes you think might be helpful – speeds up the process.
-7. Provide the information listed above, and we’ll take it from there.
+Paste this into an email or the [PCW request form](https://pcwservices.com/contact/) and fill in each line. Complete the emergency lines only for urgent requests.
 
-General planning information, not a property assessment, installation instruction, legal opinion, or determination of insurance coverage. Ask the appropriate qualified professional about your property's specific conditions.
+## Frequently asked questions
 
-## Discuss your property with PCW
+### What should an HOA include in a work order?
 
-Share the property, the reported condition, and the decision you need help making. PCW can discuss the relevant service and next steps.
+Five things: correct contact information for the person reporting and the person authorizing the work, the property and unit, a description of what was seen and where, access details including the gate code, and any other notes that might help.
 
-Request an Estimate
+### What extra information does an emergency request need?
+
+Two more items: whether tarping and emergency repairs are approved for the association, and the association’s pre-approval limit. Agree both with your vendor before storm season so they are ready to send.
+
+### Should I send gate codes by email?
+
+Send gate codes and access instructions to the vendor through a secure channel, such as the vendor’s request form or a direct message to the assigned contact. Never put them in notices posted or shared with residents.
+
+### Should I tell the vendor what I think caused the problem?
+
+Describe what was seen, where and when, and mention any earlier work in that area. Leave the diagnosis to the vendor: a past repair nearby does not prove it is the cause.
+
+## Send PCW a work order
+
+Use the [PCW request form](https://pcwservices.com/contact/) or call (949) 548-9969. For urgent leaks and storm damage, PCW provides [24/7 emergency tarping and repairs](https://pcwservices.com/services/emergency-services/) for HOA and commercial properties across Southern California: [request emergency service](https://pcwservices.com/contact/?service=Emergency+Repairs). During storm season, see [Surviving El Niño](https://pcwservices.com/knowledge-hub/surviving-el-nino/) for managing a surge of reports.
+
+General planning information, not a property assessment, installation instruction, legal opinion or determination of insurance coverage. Ask a qualified professional about your property’s specific conditions.
 
 ## Related guides
 
-![Scaffolding on a building during exterior work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Set up your office and yourself for a 10++ fold increase in work orders and requests. Stock additional common office materials, obtain emergency preapproval limits, and pick a trusted vendor. Read Guide
-![Exterior repair work in progress on a building](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Recognize the surge, manage inspections and tarps, support overwhelmed staff, and demand frequent status communication from vendors. Read Guide
+![Scaffolding on a multi-story building during exterior repair work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
+![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

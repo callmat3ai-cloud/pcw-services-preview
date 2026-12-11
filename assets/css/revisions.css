@@ -181,9 +181,14 @@ html,body {overflow-x:clip;}
 .article-layout {display:grid;grid-template-columns:240px minmax(0,1fr);gap:4rem;padding-top:3.5rem;padding-bottom:4rem;align-items:start;}
 .article-contents {position:sticky;top:120px;}
 .article-contents h2 {font-family:var(--font-body);font-size:1rem;font-weight:700;letter-spacing:0;line-height:1.5;color:var(--revision-navy);}
-.article-contents ol {padding-left:1.3rem;margin:1rem 0;}
-.article-contents li {margin-bottom:.4rem;font-size:.9375rem;line-height:1.6;color:var(--revision-copy);}
-.article-contents li a {display:inline-block;padding:.4rem 0;color:var(--revision-copy);text-decoration:underline;text-underline-offset:3px;}
+/* TOC: the number must sit beside the FIRST line of its item even when the label
+   wraps. An inline-block link with vertical padding let the marker drift toward the
+   middle of a two-line item, so the number is now its own grid column and both the
+   number and the link carry the same top padding to stay on the same line. */
+.article-contents ol {list-style:none;padding-left:0;margin:1rem 0;counter-reset:tocitem;}
+.article-contents li {counter-increment:tocitem;display:grid;grid-template-columns:1.5rem minmax(0,1fr);column-gap:.4rem;align-items:start;margin-bottom:.4rem;font-size:.9375rem;line-height:1.6;color:var(--revision-copy);}
+.article-contents li::before {content:counter(tocitem) ".";padding:.4rem 0;font-variant-numeric:tabular-nums;}
+.article-contents li a {display:block;padding:.4rem 0;color:var(--revision-copy);text-decoration:underline;text-underline-offset:3px;}
 .guide-article {max-width:40rem;min-width:0;}
 .guide-article section {padding:0;margin:0 0 2.75rem;scroll-margin-top:120px;}
 .guide-article h2,.project-record h2 {font-family:var(--font-body);font-size:1.55rem;font-weight:700;letter-spacing:-.01em;line-height:1.35;color:var(--revision-navy);margin-bottom:1rem;}
@@ -696,3 +701,8 @@ html,body {overflow-x:clip;}
 .guide-article ul.checklist {list-style:none;padding-left:0;}
 .guide-article ul.checklist li {list-style:none;margin:.6rem 0;padding-left:1.45rem;text-indent:-1.45rem;}
 .article-byline {font-size:.95rem;line-height:1.6;letter-spacing:.01em;color:var(--revision-copy);opacity:.9;margin:.4rem 0 1rem;}
+
+/* --- Copy-and-paste work order template (Article 3) --- */
+.work-order-template {margin:1.75rem 0;border:1px solid var(--revision-line);border-radius:8px;overflow:hidden;background:var(--revision-light);}
+.work-order-template .template-head {padding:.75rem 1rem;background:var(--revision-navy);color:var(--revision-white);font-weight:700;font-size:.9375rem;letter-spacing:.01em;}
+.work-order-template pre {margin:0;padding:1.25rem;white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9375rem;line-height:1.8;color:var(--revision-navy);}
