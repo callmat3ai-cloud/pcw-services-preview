@@ -19,7 +19,7 @@ Browse all guides
 
 ## What NOAA is forecasting for winter 2026–27
 
-NOAA’s Climate Prediction Center has an El Niño Advisory in effect. Its November 12, 2026 update expects El Niño to keep strengthening before it weakens in early 2027, with about a 60% chance of a historic event — stronger than any on record since 1950 ([NOAA CPC](https://pcwservices.comhttps://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)).
+NOAA’s Climate Prediction Center has an El Niño Advisory in effect. Its December 10, 2026 update expects a strong-to-very strong El Niño through January–March 2027, with a greater than 81% chance, before weakening in the Northern Hemisphere spring. The chances of a historic event reaching or exceeding +2.5°C in RONI have decreased to 1 in 4 for the November–January season, though the current El Niño already rivals the strongest events and is on track to remain historically intense ([NOAA CPC](https://pcwservices.comhttps://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)).
 
 For Southern California, NOAA’s drought outlook rates flood risk from December through March as much higher than normal, and notes that heavy-precipitation events that lead to flooding are more likely during very strong El Niños ([Drought.gov](https://pcwservices.comhttps://www.drought.gov/sector-outlooks/southern-california-drought-early-warning-outlook-december-3-2026)).
 
@@ -74,7 +74,7 @@ Complete information gets a crew to the right place faster. Before the first sto
 
 ### Is El Niño expected to affect Southern California in winter 2026–27?
 
-NOAA issued an El Niño Advisory and, as of its November 12, 2026 update, expects El Niño to keep strengthening before weakening in early 2027. NOAA’s drought outlook for Southern California rates flood risk from December through March as much higher than normal. Strong El Niños raise the odds of a wet winter but do not guarantee one.
+NOAA issued an El Niño Advisory and, as of its December 10, 2026 update, expects a strong-to-very strong El Niño through January–March 2027 before weakening in the Northern Hemisphere spring. NOAA’s drought outlook for Southern California rates flood risk from December through March as much higher than normal. Strong El Niños raise the odds of a wet winter but do not guarantee one.
 
 ### What emergency pre-approval limit should an HOA set for El Niño?
 
@@ -92,7 +92,7 @@ In PCW’s experience, collecting multiple bids for leaks does not work during E
 
 Share the property, the reported condition and the decision you need help with. PCW can walk the site and discuss [roofing](https://pcwservices.com/services/roofing/), [waterproofing](https://pcwservices.com/services/waterproofing-systems/) or [emergency response](https://pcwservices.com/services/emergency-services/) before the storms arrive. [Request an Estimate](https://pcwservices.com/contact/)
 
-General planning information, not a property assessment, installation instruction, legal opinion or determination of insurance coverage. Ask a qualified professional about your property’s specific conditions. Forecast information is current as of November 12, 2026 and is updated monthly by NOAA.
+General planning information, not a property assessment, installation instruction, legal opinion or determination of insurance coverage. Ask a qualified professional about your property’s specific conditions. Forecast information is current as of December 10, 2026 and is updated monthly by NOAA.
 
 ## Related guides
 
