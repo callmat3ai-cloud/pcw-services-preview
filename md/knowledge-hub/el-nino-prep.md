@@ -14,7 +14,7 @@ agent:
 A strong El Niño can bring a tenfold or greater increase in work orders for HOA and property management offices in Southern California. Prepare now: stock up on office supplies, get emergency pre-approval limits and tarp authority in writing, and choose one trusted repair vendor before the first storm.
 
 Read the guide
-![Scaffolding on a multi-story building during exterior repair work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp)
+![Sandbags and protective sheeting along a waterfront walkway during El Niño storm preparation](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp)
 Browse all guides
 
 ## What NOAA is forecasting for winter 2026–27
@@ -96,7 +96,7 @@ General planning information, not a property assessment, installation instructio
 
 ## Related guides
 
-![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
+![Temporary tarp secured over a residential roof to stop heavy water intrusion](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
 ![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs The details every work order needs, plus two extras for emergencies, with a copy-and-paste template. Read Guide
 Ready to Discuss Your Property?
 

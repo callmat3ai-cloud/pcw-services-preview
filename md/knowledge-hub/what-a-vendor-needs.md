@@ -90,8 +90,8 @@ General planning information, not a property assessment, installation instructio
 
 ## Related guides
 
-![Scaffolding on a multi-story building during exterior repair work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
-![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
+![Sandbags and protective sheeting along a waterfront walkway during El Niño storm preparation](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
+![Temporary tarp secured over a residential roof to stop heavy water intrusion](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

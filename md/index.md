@@ -35,15 +35,15 @@ Top Wave Divider
 At our core we are PROBLEM SOLVERS that offer construction services.
 
 ![PCW Contracting Services building exterior](https://pcwservices.com/assets/images/pcw-office-exterior.webp)
-37+
-Years Of
+21.5
+Years Average
 
-Proven Service
+Office Staff Employment
 **
 
 ### Problem Solvers
 
-We provide sound technical recommendations and practical, cost-effective solutions for each property's specific needs.
+As invited guests onto your property, we focus on providing solutions and options.
 
 **
 
@@ -101,7 +101,7 @@ PCW Contractor License #699611. Licensed and insured for general contracting acr
 
 Bottom Wave Divider
 
-## Completed Projects
+## Our Work
 
 Explore PCW’s project listings, work-in-progress photography, and service capabilities.
 
@@ -127,7 +127,7 @@ Explore work
 
 ### Repair & Maintenance
 
-Roof maintenance, decks, dry rot repairs, stucco, waterproofing, and ongoing care.
+Roof maintenance, decks, dry rot repairs, stucco, waterproofing, and ongoing maintenance care.
 
 Deck surface and perimeter walls.
 
@@ -231,8 +231,8 @@ View all Property Services
 
 The layman’s guide and resource for construction information, building components, and practical guides.
 
-![Scaffolding on a multi-story building during exterior repair work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
-![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
+![Sandbags and protective sheeting along a waterfront walkway during El Niño storm preparation](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
+![Temporary tarp secured over a residential roof to stop heavy water intrusion](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
 ![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs The details every work order needs, plus two extras for emergencies, with a copy-and-paste template. Read Guide
 View All Guides
 

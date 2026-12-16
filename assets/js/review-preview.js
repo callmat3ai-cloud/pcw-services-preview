@@ -52,15 +52,22 @@ document.querySelectorAll('.review-carousel').forEach(grid=>{
   const dwell=()=> (window.innerWidth>=821 ? 6000 : 8000);
 
   const stop=()=>{ if(timer){clearInterval(timer); timer=null;} };
-  const start=()=>{ stop(); if(reduced.matches||grid.matches(':hover')||grid.contains(document.activeElement)||controls.contains(document.activeElement)) return; timer=setInterval(()=>{ index=index>=Math.max(0,cards.length-visible())?0:index+1; update(); },dwell()); };
+  const start=()=>{ stop(); if(reduced.matches||grid.matches(':hover')||grid.contains(document.activeElement)||controls.contains(document.activeElement)||nav.contains(document.activeElement)) return; timer=setInterval(()=>{ index=index>=Math.max(0,cards.length-visible())?0:index+1; update(); },dwell()); };
+  const stage=document.createElement('div'); stage.className='review-stage';
+  grid.parentNode.insertBefore(stage,grid);
+  const band=document.createElement('div'); band.className='review-band'; band.appendChild(grid);
   const controls=document.createElement('div'); controls.className='review-controls';
-  controls.innerHTML='<button type="button" aria-label="Previous testimonials">&#8592;</button><span class="review-count" aria-live="polite"></span><button type="button" aria-label="Next testimonials">&#8594;</button>';
-  grid.insertAdjacentElement('afterend',controls);
+  controls.innerHTML='<span class="review-count" aria-live="polite"></span>';
+  const nav=document.createElement('div'); nav.className='review-nav';
+  nav.innerHTML='<button type="button" aria-label="Previous testimonials">&#8592;</button><button type="button" aria-label="Next testimonials">&#8594;</button>';
+  band.appendChild(nav); stage.appendChild(band); stage.appendChild(controls);
   const count=controls.querySelector('.review-count');
   const originalShow=show;
   const update=()=>{ originalShow(); const end=Math.min(index+visible(),cards.length); count.textContent=(end===index+1 ? String(end) : (index+1)+'–'+end)+' / '+cards.length; };
   controls.querySelectorAll('button').forEach((button,n)=>button.addEventListener('click',()=>{ stop(); const max=Math.max(0,cards.length-visible()); index=n===0?(index<=0?max:index-1):(index>=max?0:index+1); update(); }));
+  nav.querySelectorAll('button').forEach((button,n)=>button.addEventListener('click',()=>{ stop(); const max=Math.max(0,cards.length-visible()); index=n===0?(index<=0?max:index-1):(index>=max?0:index+1); update(); }));
   controls.addEventListener('mouseenter',stop); controls.addEventListener('mouseleave',start); controls.addEventListener('focusin',stop); controls.addEventListener('focusout',()=>setTimeout(start,0));
+  nav.addEventListener('mouseenter',stop); nav.addEventListener('mouseleave',start); nav.addEventListener('focusin',stop); nav.addEventListener('focusout',()=>setTimeout(start,0));
   grid.classList.add('is-active');
   update(); start();
 
