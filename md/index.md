@@ -191,7 +191,7 @@ Aesthetic Upgrades
 Below Grade Waterproofing
 Decking
 Dry Rot Repairs
-Emergency Repairs
+Emergency Services
 Interior Repairs
 Parking Structures
 Perimeter Fencing & Block Walls
@@ -418,16 +418,17 @@ Learn More
 ×
 Project Services Division
 
-### Emergency Repairs
+### Emergency Services
 
 Rapid Response, Reliable Solutions
 
-- **Emergency Tarps** – Priority response with emergency tarping to help protect the property from water intrusion.
-- **Structural Shoring** – Provide prompt temporary shoring solutions to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed. Considered a temporary shoring solution.
-- **Sandbags & Water Diversions** – Respond with emergency water diversion solutions to help redirect stormwater.
-- **Emergency Repairs** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
-- **ASTM Leak Detection** – Utilizing water intrusion testing methods to identify leak sources that help to develop targeted repair solutions.
-- **Interior Repair & Painting** – Restoring water-damaged or deteriorated interior surfaces including framing, insulation, drywall, flooring, trim, and painting.
+- **Emergency Roof Tarping** – Priority-response tarping to stop active water intrusion and protect the interior until permanent repairs can be scheduled.
+- **Sandbagging** – Sandbag placement at entries, garages and low openings ahead of a high tide or heavy-rain event.
+- **Water Drenching & Diversion** – Emergency drenching and temporary diversion to move standing or flowing water away from the structure.
+- **Berm Building** – Temporary berms built to redirect stormwater away from buildings, entries and parking areas.
+- **Structural Shoring** – Prompt temporary shoring to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed.
+- **ASTM Leak Detection** – Water-intrusion testing to identify leak sources and develop targeted repair solutions.
+- **Repairs (sub-category)** – Emergency Repairs and Interior Repair & Painting, handled under the same umbrella once the property is stabilized.
 
 Request Quote **
 Learn More
@@ -609,7 +610,7 @@ Rapid Response, Reliable Solutions
 - **Emergency Tarps** – Priority response with emergency tarping to help protect the property from water intrusion.
 - **Sandbags & Water Diversions** – Crews are ready with emergency water diversion solutions to help redirect stormwater.
 - **Structural Shoring** – Prompt temporary shoring solutions to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed. Considered a temporary shoring solution.
-- **Emergency Repairs** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
+- **Emergency Services** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
 
 Request Quote **
 Learn More

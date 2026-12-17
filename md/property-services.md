@@ -55,7 +55,7 @@ Rapid Response, Reliable Solutions
 - **Emergency Tarps** – Priority response with emergency tarping to help protect the property from water intrusion.
 - **Sandbags & Water Diversions** – Crews are ready with emergency water diversion solutions to help redirect stormwater.
 - **Structural Shoring** – Prompt temporary shoring solutions to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed. Considered a temporary shoring solution.
-- **Emergency Repairs** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
+- **Emergency Services** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
 
 Request Quote **
 Learn More

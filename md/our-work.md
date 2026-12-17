@@ -25,7 +25,7 @@ Explore the types of work in PCW’s portfolio. These are service categories, no
 ![Remodeled clubhouse interior](https://pcwservices.com/assets/images/projects/clubhouse.webp) Aesthetic Upgrades & Interiors Transforming Spaces and Elevating Value Review photos
 ![Below-grade planter waterproofing](https://pcwservices.com/assets/images/projects/mirabella-planter.webp) Below Grade Waterproofing Lasting Protection – From the Ground Down Review photos
 ![Concrete work in progress](https://pcwservices.com/assets/images/projects/concrete.webp) Concrete Specialists Concrete Solutions - Proven Results Review photos
-![Protective scaffold canopy](https://pcwservices.com/assets/images/projects/canopy.webp) Emergency Repairs Rapid Response, Reliable Solutions Review photos
+![Protective scaffold canopy](https://pcwservices.com/assets/images/projects/canopy.webp) Emergency Services Rapid Response, Reliable Solutions Review photos
 ![Parking structure repair work](https://pcwservices.com/assets/images/projects/parking-shoring.webp) Parking Structures Restoring Structural Integrity Review photos
 ![Block wall and masonry construction](https://pcwservices.com/assets/images/projects/block-wall.webp) Perimeter Fencing & Masonry Defining Boundaries, Enhancing Properties Review photos
 ![Finished elevated deck and common terrace](https://pcwservices.com/assets/images/projects/rooftop-common.webp) Podium Decks Protection Below, Beauty Above Review photos
