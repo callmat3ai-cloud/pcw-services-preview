@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/emergency-services/"
   title: "Emergency Services | 24/7 Tarping, Sandbagging & Water Control | PCW Contracting Services"
-  description: "24/7 emergency services for Southern California HOAs and commercial properties: roof tarping, sandbagging, water drenching and diversion, berm building and temporary structural shoring. Licensed general contractor #699611."
+  description: "24/7 emergency response for HOAs and commercial properties: roof tarping, sandbagging, water diversion, berm building, shoring and ASTM leak detection."
 ---
 
 Project Services Division
@@ -38,11 +38,22 @@ Repairs are a sub-category of Emergency Services: once the property is stabilize
 
 ## Project Photos
 
-PCW job photography from completed emergency work, in client-supplied order. Full galleries are published on the service pages.
+### Emergency Services on the job
 
-- **Bay Island** — Sandbag installation for high tide, sandbag installation (2 photos)
-- **Temporary Safety Shoring** (1 photo)
-- **Parking Garage Structural Shoring** (1 photo)
+3 completed projects and 4 photos from our emergency crews. Select any photo to open it full size.
+
+#### Bay Island
+
+- Sandbags stacked ahead of the high tide
+- Sandbag wall built along the property edge
+
+#### Temporary Safety Shoring
+
+- Temporary shoring holding the structure
+
+#### Parking Garage Structural Shoring
+
+- Structural shoring inside the parking garage
 
 ## Who We Serve
 

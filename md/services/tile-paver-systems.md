@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/tile-paver-systems/"
   title: "Tile, Pavers & Raised Pedestal Systems | Project Services | PCW Contracting Services"
-  description: "Tile, Pavers & Raised Pedestal Systems: Tile, Pavers & Raised Pedestal Systems. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Tile, paver and raised pedestal systems for entry drives, building entries, pool decks and podium decks, with finishes that access underlying waterproofing."
 ---
 
 Project Services Division

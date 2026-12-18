@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/exterior-repairs/"
   title: "Exterior Repairs | Property Services | PCW Contracting Services"
-  description: "Comprehensive exterior carpentry, architectural trim repair, siding repairs, and general building envelope upkeep. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+  description: "Exterior repairs for HOAs: siding and trim repair, exterior doors, gates, attic and soffit vents, and general carpentry for common elements."
 ---
 
 Service Hero Header

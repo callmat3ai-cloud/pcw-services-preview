@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/concrete-fences/"
   title: "Concrete Fences | Property Services | PCW Contracting Services"
-  description: "Structural stabilization, panel realignment, footing repair, and aesthetic refurbishment for precast concrete fencing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+  description: "Precast concrete fence repair for HOAs: panel replacement, post realignment, footing reinforcement, anti-graffiti coatings and joint caulking."
 ---
 
 Service Hero Header

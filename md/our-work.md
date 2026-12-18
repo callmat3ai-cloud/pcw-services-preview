@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/our-work/"
   title: "Our Work & Project Capabilities | PCW Contracting Services"
-  description: "Explore PCW's capabilities-first portfolio across HOA & Commercial, School & Hospital, and Component Repair sectors. Approved documentation available during proposal discussions."
+  description: "PCW's project portfolio: capabilities across high-rise, decking, concrete, roofing, stucco and waterproofing, plus school and hospital project listings."
 ---
 
 Completed Projects

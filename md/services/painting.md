@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/painting/"
   title: "Painting & Waterproof Coatings | Project Services | PCW Contracting Services"
-  description: "Exterior architectural coatings, waterproofing and building-envelope repair, and commercial repaint programs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+  description: "Exterior painting and waterproof coatings for HOAs and commercial parks: full repaints, high-build acrylic systems, stucco patching and color renderings."
 ---
 
 Service Hero Header

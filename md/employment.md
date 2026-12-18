@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/employment/"
   title: "Employment // Send Your Resume | PCW Contracting Services"
-  description: "Employment inquiries for PCW Contracting Services. Email Customerservice@pcwservices.com and attach your resume in your email client. No job listings or file uploads are available on this page."
+  description: "Employment at PCW Contracting Services: send your resume by email to Customerservice@pcwservices.com. No job listings or file uploads on this page."
 ---
 
 Employment Inquiries

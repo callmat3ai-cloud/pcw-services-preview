@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/our-work/hoag-hospital/"
   title: "Hoag Hospital | PCW Contracting Services"
-  description: "PCW portfolio entry for Hoag Hospital. Contact PCW for project-specific scope and photography."
+  description: "Hoag Hospital project listing: 3 photos showing lobby floor protection, the floor opened to expose framing, and temporary plywood coverage during subfloor work."
 ---
 
 # Hoag Hospital
@@ -35,6 +35,18 @@ For descriptions of PCW's capabilities, visit the service directories. These des
 Project Services
 Property Services
 All school and hospital entries
+## Project Photos
+
+### Hoag Hospital on the job
+
+1 completed project and 3 photos from our hospital crews. Select any photo to open it full size.
+
+#### Hoag Hospital
+
+- Lobby floor protected before subfloor work
+- Floor opened to expose the framing below
+- Opened floor covered in plywood and tape
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

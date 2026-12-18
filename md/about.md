@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/about/"
   title: "About PCW Contracting Services | 37+ Years General Contractor"
-  description: "Learn about PCW Contracting Services. Established in 1989 (over 37+ years), licensed General Building and Roofing Contractor #699611 serving Southern California."
+  description: "PCW Contracting Services: licensed, bonded and insured general contractor #699611 established in 1989 for Southern California HOAs and commercial properties."
 ---
 
 The PCW Difference

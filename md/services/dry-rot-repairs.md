@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/dry-rot-repairs/"
   title: "Dry Rot Repairs | Property Services | PCW Contracting Services"
-  description: "Dry Rot Repairs: Dry Rot Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Dry rot repairs for HOAs and commercial properties: temporary shoring, structural component replacement, and deck and railing restoration by PCW crews."
 ---
 
 Property Services Division

@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/common-area-components/"
   title: "Common Area Components | Property Services | PCW Contracting Services"
-  description: "Common Area Components: Common Area Components. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Common area and exterior component repair for HOAs: stucco, siding, trim, fascia, clubhouse renovations and phased capital improvement planning."
 ---
 
 Property Services Division

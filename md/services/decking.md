@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/decking/"
   title: "Decking | Project Services | PCW Contracting Services"
-  description: "Decking: Decking. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Project Services deck systems for Southern California HOAs: certified installers, deck-to-wall flashings, dry rot and structural repair, extended warranties."
 ---
 
 Project Services Division
@@ -61,6 +61,45 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Deck Systems on the job
+
+7 completed projects and 12 photos from our deck crews. Select any photo to open it full size.
+
+#### Indigo
+
+- Deck system and painting project
+- Deck and painting work completed
+
+#### Esplanade Sunset
+
+- Major dry rot and decking repair work
+
+#### Rear Deck & Perimeter Walls
+
+- Rebuilt rear deck with perimeter walls
+
+#### Helipad Resurfacing
+
+- Helipad resurfacing on the roof
+
+#### Roof Top Private Deck
+
+- Existing roof-top decking before removal
+- Roof-top deck boards coming up
+- New roof-top deck system installed
+- Tear-off across the private roof deck
+- Private roof-top deck rebuilt
+
+#### Custom Acrylic Deck System
+
+- Custom acrylic deck system finished
+
+#### Sport Court & Surrounding Deck
+
+- New sport court with the surrounding deck
 
 Ready to Discuss Your Property?
 

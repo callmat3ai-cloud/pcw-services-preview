@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/repair-history-tracking/"
   title: "Repair-History Tracking | Property Services | PCW Contracting Services"
-  description: "Structured digital documentation, GPS photo records, and unit-by-unit repair archives for property management continuity. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+  description: "Repair-history tracking for HOAs: unit-by-unit digital work logs, GPS-referenced photo archives, paint codes and annual summaries for reserve studies."
 ---
 
 Service Hero Header

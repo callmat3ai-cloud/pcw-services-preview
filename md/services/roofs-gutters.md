@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/roofs-gutters/"
   title: "Roofs | Property Services | PCW Contracting Services"
-  description: "Roofs: Roofs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Roof repair and replacement for HOAs: leak inspection, new flat and pitched roof systems, certified installers, gutter cleaning and maintenance."
 ---
 
 Property Services Division

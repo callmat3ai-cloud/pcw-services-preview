@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/flashing/"
   title: "Flashing | Property Services | PCW Contracting Services"
-  description: "Installation and replacement of sheet metal flashings, roof-to-wall transitions, deck edge metal, and drip caps. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+  description: "Custom sheet metal flashing for HOAs and commercial buildings: roof-to-wall transitions, deck edge metal, drip caps, counter-flashing and chimney crickets."
 ---
 
 Service Hero Header

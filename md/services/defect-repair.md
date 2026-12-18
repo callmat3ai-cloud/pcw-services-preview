@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/defect-repair/"
   title: "Defect Repair | Project Services | PCW Contracting Services"
-  description: "Reconstruction and physical repair of building envelope, structural, and waterproofing defects for community associations. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+  description: "Construction defect repair for HOAs: building envelope, structural and waterproofing reconstruction executed from approved plans with photo documentation."
 ---
 
 Service Hero Header

@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/below-grade-waterproofing/"
   title: "Below Grade Waterproofing | Project Services | PCW Contracting Services"
-  description: "Below Grade Waterproofing: Below Grade Waterproofing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Below-grade waterproofing for Southern California HOAs: excavation and shoring, positive and negative side systems, drainage, and extended warranties."
 ---
 
 Project Services Division
@@ -61,6 +61,25 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Below Grade Waterproofing on the job
+
+2 completed projects and 7 photos from our waterproofing crews. Select any photo to open it full size.
+
+#### Mirabella
+
+- Wilshire planter opened for the excavation
+- Concrete planter surfaces prepped for coating
+- Waterproofing applied inside the planter
+- Completed Wilshire planter with new coating
+
+#### Aqua
+
+- Crews working beside the exposed channel
+- Curved channel cut back to expose the piping
+- Finished planters beside the building
 
 Ready to Discuss Your Property?
 

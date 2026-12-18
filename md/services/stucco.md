@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/stucco/"
   title: "Stucco | Project Services | PCW Contracting Services"
-  description: "Stucco: Stucco. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Stucco installation and repair for HOAs: new applications, cracked surface restoration, custom finish coats, and weep screed and flashing work."
 ---
 
 Project Services Division
@@ -59,6 +59,22 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Stucco & Finishes on the job
+
+2 completed projects and 4 photos from our stucco and finish crews. Select any photo to open it full size.
+
+#### Stucco Restoration
+
+- New building paper and lath on the wall
+- Scratch coat over the new lath
+- Completed stucco restoration
+
+#### Hollywood Regis
+
+- Stucco and window repairs on the building
 
 Ready to Discuss Your Property?
 

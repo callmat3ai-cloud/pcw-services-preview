@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/parking-structures/"
   title: "Parking Structures | Project Services | PCW Contracting Services"
-  description: "Parking Structures: Parking Structures. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Parking structure repair for HOAs and commercial properties: concrete replacement, epoxy injection, spall repair, waterproofing, drainage and traffic coatings."
 ---
 
 Project Services Division
@@ -61,6 +61,23 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Parking Structures on the job
+
+2 completed projects and 5 photos from our parking-structure crews. Select any photo to open it full size.
+
+#### Hillside Terrace
+
+- New concrete floor in the parking structure
+- Rebar set and concrete poured
+- Finished concrete floor in the structure
+
+#### Parking Garage
+
+- Structural safety shoring at the garage
+- Spall repairs across the structure
 
 Ready to Discuss Your Property?
 

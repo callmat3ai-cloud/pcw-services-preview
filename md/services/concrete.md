@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/concrete/"
   title: "Concrete Services | Project Services | PCW Contracting Services"
-  description: "Concrete Services: Concrete Services. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Concrete services for HOAs: flatwork, custom finishes, podium decks, structural and post-tension repairs, and spall repair across Southern California."
 ---
 
 Project Services Division
@@ -61,6 +61,47 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
 - [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/)
+
+## Project Photos
+
+### Concrete Specialists on the job
+
+6 completed projects and 17 photos from our concrete crews. Select any photo to open it full size.
+
+#### Mirabella Stairs
+
+- Original Wilshire stairs before the rebuild
+- Concrete stairs rebuilt on the original line
+- Completed Wilshire stairs with new finish
+
+#### SAG-AFTRA Building
+
+- Concrete project across the building
+- Concrete pumped up to the roof of the building
+- Concrete hose run through the top-floor hallways
+- Concrete route past the Meryl Streep Center
+- New concrete walkway around the roof top
+
+#### Hillside Terrace
+
+- Swale trench with reinforcement and forms
+- Crews placing concrete in the swale trench
+- Finished concrete swale beside the slope
+
+#### Parking Structure Drive Ramp
+
+- Drive ramp replacement at the parking structure
+
+#### Stair Replacement
+
+- New stair flight under installation
+- Completed stair replacement with handrail
+
+#### Mirabella Common Area
+
+- Original common area before removal
+- Common area and driveway taken out
+- New common area and drive ramp
 
 Ready to Discuss Your Property?
 
