@@ -14,7 +14,7 @@ agent:
 During a strong El Niño, HOA and property management offices can receive more leak reports than any team or contractor can resolve at once. The offices that come through it best triage every report the same way, tell residents which repair step is underway, demand regular vendor updates and protect their staff from burnout.
 
 Read the guide
-![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp)
+![Temporary tarp secured over a residential roof to stop heavy water intrusion](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp)
 Browse all guides
 
 Getting ready before the storms? Start with [El Niño Prep for HOA Boards and Property Managers](https://pcwservices.com/knowledge-hub/el-nino-prep/).
@@ -90,7 +90,7 @@ General planning information, not a property assessment, installation instructio
 
 ## Related guides
 
-![Scaffolding on a multi-story building during exterior repair work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
+![Sandbags and protective sheeting along a waterfront walkway during El Niño storm preparation](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
 ![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs The details every work order needs, plus two extras for emergencies, with a copy-and-paste template. Read Guide
 Ready to Discuss Your Property?
 

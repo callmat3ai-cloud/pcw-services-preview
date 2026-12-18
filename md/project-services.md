@@ -37,7 +37,7 @@ Aesthetic Upgrades Transforming Spaces and Elevating Value View service details
 Below Grade Waterproofing Lasting Protection – From the Ground Down View service details
 Decking Protecting Decks, Preserving Value View service details
 Dry Rot Repairs Strength Renewed, Protection Restored View service details
-Emergency Repairs Rapid Response, Reliable Solutions View service details
+Emergency Services Rapid Response, Reliable Solutions View service details
 Interior Repairs From Restoration to Refinement View service details
 Parking Structures Restoring Structural Integrity View service details
 Perimeter Fencing & Block Walls Defining Boundaries, Enhancing Properties View service details
@@ -178,14 +178,14 @@ Learn More
 ×
 Project Services Division
 
-### Emergency Repairs
+### Emergency Services
 
 Rapid Response, Reliable Solutions
 
 - **Emergency Tarps** – Priority response with emergency tarping to help protect the property from water intrusion.
 - **Structural Shoring** – Provide prompt temporary shoring solutions to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed. Considered a temporary shoring solution.
 - **Sandbags & Water Diversions** – Respond with emergency water diversion solutions to help redirect stormwater.
-- **Emergency Repairs** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
+- **Emergency Services** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
 - **ASTM Leak Detection** – Utilizing water intrusion testing methods to identify leak sources that help to develop targeted repair solutions.
 - **Interior Repair & Painting** – Restoring water-damaged or deteriorated interior surfaces including framing, insulation, drywall, flooring, trim, and painting.
 

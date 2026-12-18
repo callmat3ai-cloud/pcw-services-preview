@@ -5,15 +5,15 @@ agent:
   documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/emergency-services/"
-  title: "Emergency Repairs | Project Services | PCW Contracting Services"
-  description: "Emergency Repairs: Emergency Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  title: "Emergency Services | 24/7 Tarping, Sandbagging & Water Control | PCW Contracting Services"
+  description: "24/7 emergency services for Southern California HOAs and commercial properties: roof tarping, sandbagging, water drenching and diversion, berm building and temporary structural shoring. Licensed general contractor #699611."
 ---
 
 Project Services Division
 
-# Emergency Repairs // Rapid Response, Reliable Solutions
+# Emergency Services // Rapid Response, Reliable Solutions
 
-Priority response with emergency tarping to help protect the property from water intrusion.
+24/7 emergency response for HOAs and commercial properties — tarping, sandbagging, water control and shoring — with the repairs that follow handled under the same umbrella.
 
 ![Scaffold canopy protecting a building](https://pcwservices.com/assets/images/projects/canopy.webp)
 **Work in progress:** Scaffold canopy installed to protect an occupied building during work.
@@ -22,12 +22,27 @@ Priority response with emergency tarping to help protect the property from water
 
 PCW Contracting Services executes this classification under California State License #699611 with dedicated field supervision and scope accountability tailored to occupied properties.
 
-- **Emergency Tarps** – Priority response with emergency tarping to help protect the property from water intrusion.
-- **Structural Shoring** – Provide prompt temporary shoring solutions to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed. Considered a temporary shoring solution.
-- **Sandbags & Water Diversions** – Respond with emergency water diversion solutions to help redirect stormwater.
-- **Emergency Repairs** – Emergency repair services to address unexpected building or property damage, restoring safety and minimizing additional disruption and damage.
-- **ASTM Leak Detection** – Utilizing water intrusion testing methods to identify leak sources that help to develop targeted repair solutions.
-- **Interior Repair & Painting** – Restoring water-damaged or deteriorated interior surfaces including framing, insulation, drywall, flooring, trim, and painting.
+- **Emergency Roof Tarping** – Priority-response tarping to stop active water intrusion and protect the interior until permanent repairs can be scheduled.
+- **Sandbagging** – Sandbag placement at entries, garages and low openings ahead of a high tide or heavy-rain event — as delivered for Bay Island.
+- **Water Drenching & Diversion** – Emergency drenching and temporary diversion to move standing or flowing water away from the structure and occupied areas.
+- **Berm Building** – Temporary berms built to redirect stormwater away from buildings, entries and parking areas.
+- **Structural Shoring** – Prompt temporary shoring to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed.
+- **ASTM Leak Detection** – Water-intrusion testing to identify leak sources and develop targeted repair solutions.
+
+## Emergency Repairs
+
+Repairs are a sub-category of Emergency Services: once the property is stabilized the repair work follows under the same emergency umbrella — same crew, same supervision, same accountability.
+
+- **Emergency Repairs** – Repair work to address unexpected building or property damage, restoring safety and limiting additional disruption.
+- **Interior Repair & Painting** – Restoring water-damaged or deteriorated interior surfaces including framing, insulation, drywall, flooring, trim and paint.
+
+## Project Photos
+
+PCW job photography from completed emergency work, in client-supplied order. Full galleries are published on the service pages.
+
+- **Bay Island** — Sandbag installation for high tide, sandbag installation (2 photos)
+- **Temporary Safety Shoring** (1 photo)
+- **Parking Garage Structural Shoring** (1 photo)
 
 ## Who We Serve
 
@@ -53,6 +68,7 @@ Established 1989 (37+ Years)
 Submit your property address and requirements below and a PCW representative will follow up.
 
 Request Proposal **
+
 Or Call (949) 548-9969
 
 ### Related Services

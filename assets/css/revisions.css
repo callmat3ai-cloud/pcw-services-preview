@@ -719,3 +719,37 @@ html,body {overflow-x:clip;}
 .guide-article .work-order-template a:not(.btn) {color:var(--revision-blue);text-decoration:underline;text-underline-offset:3px;font-weight:500;}
 .guide-article p a:not(.btn):hover,
 .guide-article li a:not(.btn):hover {color:var(--revision-navy);}
+
+/* ==========================================================================
+   PCW review pass — Dec 2026 (Greg feedback)
+   1. Capability taglines under each Our Work tile heading (tag line came from
+      the condensed service information already on the site).
+   2. Testimonial scroll arrows moved from below the cards to the left/right of
+      the cards, vertically centred, so they are found without scrolling past
+      the quote. Phones keep the arrows directly under the card.
+   ========================================================================== */
+.capability-tile .capability-tag { font-size: 0.9rem; line-height: 1.55; font-weight: 600; margin: 0; }
+.portfolio-capabilities .capability-tile .capability-tag { color: var(--gold-400); }
+.portfolio-maintenance .capability-tile .capability-tag { color: var(--revision-navy); }
+
+.review-stage { position: relative; }
+.review-band { position: relative; }
+.review-carousel-status + .review-stage .review-carousel { margin-top: 0 !important; }
+.review-stage .review-nav { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 1.15rem; }
+.review-stage .review-nav button { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--revision-line); border-radius: 50%; background: var(--revision-navy); color: var(--revision-white); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.review-stage .review-nav button:hover { border-color: var(--gold-400); color: var(--gold-400); }
+.review-stage .review-nav button:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+.review-stage .review-controls { margin-top: 1.1rem; }
+
+@media (min-width: 1000px) {
+  /* Flank the testimonial cards: the arrows sit just outside the card band,
+     centred on the band's own mid-height (the band wraps only the track, so the
+     count row below cannot pull them off centre). */
+  .review-band .review-nav { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(calc(100% + 3rem), calc(100vw - 1rem)); margin: 0; justify-content: space-between; pointer-events: none; }
+  .review-band .review-nav button { pointer-events: auto; }
+  .review-stage .review-controls { margin-top: 1.5rem; }
+}
+
+@media (max-width: 999px) {
+  .review-stage .review-nav { order: 2; }
+}

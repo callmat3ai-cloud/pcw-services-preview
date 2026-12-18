@@ -20,8 +20,8 @@ The layman’s guide and resource for construction information, building compone
 Three practical guides for HOA boards and property managers preparing for storm season: how to get ready, how to survive the surge of work orders, and what a vendor needs from you to respond quickly. Additional topics are in review and will be published once they are finalized.
 
 ![Roof inspection ahead of storm season](https://pcwservices.com/assets/images/projects/roof-leak.webp)
-![Scaffolding on a multi-story building during exterior repair work](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
-![Crew repairing the exterior of an apartment building from a lift](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
+![Sandbags and protective sheeting along a waterfront walkway during El Niño storm preparation](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
+![Temporary tarp secured over a residential roof to stop heavy water intrusion](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
 ![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs The details every work order needs, plus two extras for emergencies, with a copy-and-paste template. Read Guide
 Ready to Discuss Your Property?
 
