@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/water-testing/"
   title: "Water Testing | Property Services | PCW Contracting Services"
-  description: "Water Testing: Water Testing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Water testing for HOAs: ASTM water-intrusion testing, balcony, deck and roof leak detection, moisture readings and a written follow-up repair report."
 ---
 
 Property Services Division

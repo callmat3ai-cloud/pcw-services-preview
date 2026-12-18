@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/our-work/glendale-memorial/"
   title: "Glendale Memorial | PCW Contracting Services"
-  description: "PCW portfolio entry for Glendale Memorial. Contact PCW for project-specific scope and photography."
+  description: "Glendale Memorial Hospital project listing: 7 photos of the Heart Center exterior, deep excavation, safety plate shoring, waterproofing and stamped concrete."
 ---
 
 # Glendale Memorial
@@ -35,6 +35,22 @@ For descriptions of PCW's capabilities, visit the service directories. These des
 Project Services
 Property Services
 All school and hospital entries
+## Project Photos
+
+### Glendale Memorial Hospital on the job
+
+1 completed project and 7 photos from our hospital crews. Select any photo to open it full size.
+
+#### Glendale Memorial Hospital
+
+- Heart Center exterior elevation
+- Excavation 24 feet deep beside the building
+- Safety plate shoring holding the excavation
+- Welding the safety plate shoring in place
+- Excavation depth with the wall face prepped
+- Waterproof system installed on the wall
+- Backfill topped with stamped concrete
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

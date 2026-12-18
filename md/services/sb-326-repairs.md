@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/sb-326-repairs/"
   title: "SB 326 Repairs | Property Services | PCW Contracting Services"
-  description: "SB 326 Repairs: SB 326 Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "SB 326 repair work for HOAs: emergency shoring, framing and joist repair, guardrail and handrail fixes, deck-to-wall flashings and waterproofing replacement."
 ---
 
 Property Services Division

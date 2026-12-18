@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/dry-rot-repair/"
   title: "Dry Rot Repairs | Project Services | PCW Contracting Services"
-  description: "Dry Rot Repairs: Dry Rot Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Dry rot repair for Southern California HOAs: emergency shoring, structural components, decks, railings, framing, siding and trim restored or replaced."
 ---
 
 Project Services Division
@@ -59,6 +59,49 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Dry Rot Projects on the job
+
+7 completed projects and 16 photos from our dry-rot crews. Select any photo to open it full size.
+
+#### Indigo
+
+- Major dry rot and painting project
+- Dry rot repairs exposed on the framing
+
+#### Ardmore
+
+- Scaffolding across the building entrance
+- Scaffolding and mesh along the street facade
+- Scaffolding around the courtyard elevations
+
+#### Esplanade Sunset
+
+- Timber scaffolding over the front elevation
+- Balcony openings reopened as repairs proceed
+- Completed dry rot, deck and railing project
+
+#### Heather Village
+
+- Dry rot posts replaced at the walkway
+- New footing and post set in place
+
+#### Stair & Deck Rebuild
+
+- Stair and deck rebuild under way
+
+#### Meadowood
+
+- Siding replacement at the building sign
+- Siding work from the corner of the building
+
+#### Dry Rot Stair Repair
+
+- Dry rot opened at the stair framing
+- Dry rot exposed beside the stairs
+- Stairs rebuilt after the dry rot repair
 
 Ready to Discuss Your Property?
 

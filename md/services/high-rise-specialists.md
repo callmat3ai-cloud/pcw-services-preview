@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/high-rise-specialists/"
   title: "Highrise Specialists | Project Services | PCW Contracting Services"
-  description: "Highrise Specialists: Highrise Specialists. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "High-rise specialists for occupied towers: swing-stage certified crews, exterior repairs, façade maintenance equipment, amenity upgrades and waterproofing."
 ---
 
 Project Services Division
@@ -61,6 +61,47 @@ Or Call (949) 548-9969
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
 - [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/)
+
+## Project Photos
+
+### Highrise Specialists on the job
+
+5 completed projects and 20 photos from our high-rise crews. Select any photo to open it full size.
+
+#### Shoreline Gateway
+
+- Exterior deck and railing project
+- Pedestrian canopy at Shoreline Gateway
+- BMU basket at the building facade
+- Crews working at height on the facade
+- Crews working at the 17th floor
+- Harnessed worker at the rooftop edge
+- Worker leaning out over the roof edge
+- Crews laying out the FRP panels
+- Crews installing FRP on the facade
+
+#### Harbor Place Tower
+
+- Exterior wall coating across the tower
+- Suspended platform at the tower facade
+
+#### 255 Grand
+
+- Deck and railing project at the tower
+- Canopy protection over the project walkway
+- Decking, railing and spall repairs combined
+
+#### 601 Lido
+
+- Balcony railing redesigned and installed
+
+#### Diplomat
+
+- 17 story lift set against the tower
+- Lift platform raised at the tower facade
+- Facade maintenance equipment being installed
+- Roof-top catwalk above the tower
+- Maintenance system installation at the roof
 
 Ready to Discuss Your Property?
 

@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/spall-repairs/"
   title: "Spall Repairs | Project Services | PCW Contracting Services"
-  description: "Spall Repairs: Spall Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Spall repair for concrete decks, parking structures, exteriors, pool vaults and bridges: unsound concrete removal, rebar repair and concrete patching."
 ---
 
 Project Services Division
@@ -60,6 +60,30 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Spall Repairs & FRP on the job
+
+3 completed projects and 9 photos from our spall and FRP crews. Select any photo to open it full size.
+
+#### Villa Riviera
+
+- Exterior concrete spall repair at the facade
+
+#### Parking Structure
+
+- Spall repairs across the parking structure
+- Concrete spall removal at the slab edge
+- Spall removal where the floor failed
+- Exposed and rusted rebar in the slab
+- Spall areas cleaned and ready for repair
+
+#### FRP Installation
+
+- Suspended platform at the building facade
+- Crews in protective gear on the platform
+- Working platform along the building face
 
 Ready to Discuss Your Property?
 

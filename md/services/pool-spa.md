@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/pool-spa/"
   title: "Pool & Spa | Project Services | PCW Contracting Services"
-  description: "Pool & Spa: Pool & Spa. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Pool and spa installation and repair for HOAs: replastering, coping replacement, pool vault waterproofing, fiberglass finishes and equipment upgrades."
 ---
 
 Project Services Division
@@ -61,6 +61,32 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/)
+
+## Project Photos
+
+### Pools & Spas on the job
+
+4 completed projects and 8 photos from our pool and spa crews. Select any photo to open it full size.
+
+#### Hollywood Regis
+
+- Pool and spa rebuild under way
+- Pool, spa and podium deck rebuilt
+- Completed pool and deck project
+
+#### Blair House
+
+- Roof-top pool and pavers over the parking structure
+- Roof-top recreation area rebuilt
+- Pool, spa, pavers and planters finished
+
+#### International Tower
+
+- Pool and pool deck replacement
+
+#### Pool Finish Installation
+
+- Pool finish installation in the shell
 
 Ready to Discuss Your Property?
 

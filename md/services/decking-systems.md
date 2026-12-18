@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/decking-systems/"
   title: "Decking | Property Services | PCW Contracting Services"
-  description: "Decking: Decking. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Property Services deck repair for HOAs: SB 326 and SB 721 deck repairs, dry rot and structural fixes, deck-to-wall flashings and maintenance programs."
 ---
 
 Property Services Division

@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/interior-remodel/"
   title: "Aesthetic Upgrades | Project Services | PCW Contracting Services"
-  description: "Aesthetic Upgrades: Aesthetic Upgrades. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Aesthetic upgrades for HOAs and commercial buildings: common areas, clubhouses, lobbies, building facades, podium decks and office tenant improvements."
 ---
 
 Project Services Division
@@ -61,6 +61,45 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Aesthetic Upgrades & Interiors on the job
+
+6 completed projects and 15 photos from our interior and amenity crews. Select any photo to open it full size.
+
+#### La Tour
+
+- Clubhouse demolition in progress
+- Custom ceiling frame going in
+- Clubhouse ceiling finished
+- Bar and counter top build
+- Finished clubhouse bar
+- Finished clubhouse interior
+
+#### Beachwalk
+
+- Clubhouse kitchen and island seating
+- Kitchen beneath the exposed timber trusses
+
+#### Blair House
+
+- Recreation deck stripped before the rebuild
+- Roof-top pool, tennis court and terrace
+
+#### Wilshire Westholme
+
+- Roof-top amenity terrace with seating
+- Roof-top pavers beside the outdoor seating
+- Grated running track across the roof deck
+
+#### Harbor Place Tower
+
+- Wall coating over the entire building
+
+#### Aqua
+
+- Paver installation in progress
 
 Ready to Discuss Your Property?
 

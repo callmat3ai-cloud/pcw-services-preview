@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/interior-repairs/"
   title: "Interior Repairs | Project Services | PCW Contracting Services"
-  description: "Interior Repairs: Interior Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Interior repairs for water-damaged buildings: drywall, finish carpentry, flooring, dry rot repair and premium painting that restores units and common spaces."
 ---
 
 Project Services Division

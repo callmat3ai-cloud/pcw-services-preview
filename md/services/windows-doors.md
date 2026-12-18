@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/windows-doors/"
   title: "Windows & Doors | Property Services | PCW Contracting Services"
-  description: "Windows & Doors: Windows & Doors. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Window and door replacement for HOAs: reglazing, building envelope integration, and ASTM water testing and repair to restore weather resistance."
 ---
 
 Property Services Division

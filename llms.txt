@@ -1,70 +1,89 @@
 # PCW Contracting Services
 
-> Southern California general contractor serving homeowner associations, commercial properties, and other building types since 1989. California contractor license #699611.
+PCW Contracting Services is a Southern California general contractor established in 1989 and licensed under California contractor license #699611 (B – General Contractor, C39 – Roofing Contractor). The company serves HOA boards, property managers and commercial property owners from its Costa Mesa headquarters, with two service divisions: Project Services for large-scale reconstruction and building-envelope repair, and Property Services for component repairs and ongoing maintenance.
 
-## Contact
-- Office: 981 W. 18th Street, Costa Mesa, CA 92627
+## Key facts
+
+- Company: PCW Contracting Services (PCW)
+- Founded: 1989
+- California contractor license: #699611 (B and C39)
+- Service area: Southern California
+- Headquarters: 981 W. 18th Street, Costa Mesa, CA 92627
 - Phone: (949) 548-9969
 - Email: Customerservice@pcwservices.com
-- Office hours: Monday–Friday, 8:00 AM–4:00 PM; closed Saturday and Sunday.
+- Office hours: Monday–Friday, 8:00 AM–4:00 PM; closed Saturday and Sunday
+- Website: https://pcwservices.com/
 
 ## Core pages
-- [Home](https://pcwservices.com/): Home: commercial and HOA reconstruction services, completed projects, testimonials, and contact.
-- [About](https://pcwservices.com/about/): About: company background, licensing, and the reasons clients choose PCW.
-- [Contact](https://pcwservices.com/contact/): Contact: request an estimate and reach the Costa Mesa office.
-- [Employment](https://pcwservices.com/employment/): Employment: send a resume by email to Customerservice@pcwservices.com.
-- [Testimonials](https://pcwservices.com/testimonials/): Client testimonials from community managers, board members, and property owners.
-- [Project Services](https://pcwservices.com/project-services/): Project services for large-scale reconstruction and building envelope repair.
-- [Property Services](https://pcwservices.com/property-services/): Property services for individual repairs and ongoing maintenance.
-- [Our Work](https://pcwservices.com/our-work/): Portfolio of PCW work and project listings.
-- [Knowledge Hub](https://pcwservices.com/knowledge-hub/): Knowledge hub index with three approved construction guides.
 
-## Approved guides
-- [El Niño Prep](https://pcwservices.com/knowledge-hub/el-nino-prep/): Preparing a property and office for storm-season work orders.
-- [Surviving El Niño](https://pcwservices.com/knowledge-hub/surviving-el-nino/): Managing inspections, tarps, and communication during storm season.
-- [What A Vendor Needs](https://pcwservices.com/knowledge-hub/what-a-vendor-needs/): Information to provide a vendor before emergency repair work.
+- [Home](https://pcwservices.com/): Overview of PCW's HOA and commercial reconstruction work, project capability highlights, client testimonials and the two service directories.
+- [About](https://pcwservices.com/about/): Company background, the 12 reasons clients choose PCW, licensing, client types and trade affiliations.
+- [Contact](https://pcwservices.com/contact/): Request an estimate or property walkthrough; headquarters address, phone, email and office hours.
+- [Employment](https://pcwservices.com/employment/): How to apply by sending a resume by email; no job listings or upload form are offered on this page.
+- [Project Services](https://pcwservices.com/project-services/): Division overview for large-scale reconstruction, building-envelope repair, concrete repair and specialized exterior services.
+- [Property Services](https://pcwservices.com/property-services/): Division overview for ongoing component repairs, SB 326 work, leak investigation and preventative maintenance.
+- [Our Work](https://pcwservices.com/our-work/): Capabilities-first portfolio, school and hospital project listings, and repair and maintenance capabilities.
+- [Knowledge Hub](https://pcwservices.com/knowledge-hub/): Index of the storm-season guides for HOA boards and property managers, with a summary of each guide.
+- [Testimonials](https://pcwservices.com/testimonials/): Client reviews from property managers, board members and owners, plus PCW's reference verification policy.
+
+## Knowledge Hub guides
+
+- [El Niño Prep](https://pcwservices.com/knowledge-hub/el-nino-prep/): How HOA boards and property managers prepare for the 2026–27 El Niño, including approval authority, tarp limits and a storm checklist.
+- [Surviving El Niño](https://pcwservices.com/knowledge-hub/surviving-el-nino/): How HOA offices manage the storm-season surge in leak reports, resident communication, vendor updates and staff care.
+- [What a Vendor Needs](https://pcwservices.com/knowledge-hub/what-a-vendor-needs/): The work order checklist for HOAs and property managers, with emergency extras and a copy-and-paste template.
 
 ## Project listings
-- [Glendale Memorial](https://pcwservices.com/our-work/glendale-memorial/): Glendale Memorial project listing.
-- [Hoag Hospital](https://pcwservices.com/our-work/hoag-hospital/): Hoag Hospital project listing.
-- [Lincoln Elementary](https://pcwservices.com/our-work/lincoln-elementary/): Lincoln Elementary project listing.
-- [South Bay Adult School](https://pcwservices.com/our-work/south-bay-adult-school/): South Bay Adult School project listing.
-- [Tulita Elementary](https://pcwservices.com/our-work/tulita-elementary/): Tulita Elementary project listing.
 
-## Service pages
-- [Below Grade Waterproofing](https://pcwservices.com/services/below-grade-waterproofing/): Below Grade Waterproofing service details.
-- [Block Walls](https://pcwservices.com/services/block-walls/): Block Walls service details.
-- [Common Area Components](https://pcwservices.com/services/common-area-components/): Common Area Components service details.
-- [Concrete Fences](https://pcwservices.com/services/concrete-fences/): Concrete Fences service details.
-- [Concrete](https://pcwservices.com/services/concrete/): Concrete service details.
-- [Decking Systems](https://pcwservices.com/services/decking-systems/): Decking Systems service details.
-- [Decking](https://pcwservices.com/services/decking/): Decking service details.
-- [Defect Repair](https://pcwservices.com/services/defect-repair/): Defect Repair service details.
-- [Dry Rot Repair](https://pcwservices.com/services/dry-rot-repair/): Dry Rot Repair service details.
-- [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/): Dry Rot Repairs service details.
-- [Emergency Services](https://pcwservices.com/services/emergency-services/): Emergency Services service details.
-- [Exterior Repairs](https://pcwservices.com/services/exterior-repairs/): Exterior Repairs service details.
-- [Flashing](https://pcwservices.com/services/flashing/): Flashing service details.
-- [Frp Systems](https://pcwservices.com/services/frp-systems/): Frp Systems service details.
-- [High Rise Specialists](https://pcwservices.com/services/high-rise-specialists/): High Rise Specialists service details.
-- [Interior Remodel](https://pcwservices.com/services/interior-remodel/): Interior Remodel service details.
-- [Interior Repairs](https://pcwservices.com/services/interior-repairs/): Interior Repairs service details.
-- [Maintenance Programs](https://pcwservices.com/services/maintenance-programs/): Maintenance Programs service details.
-- [Painting Services](https://pcwservices.com/services/painting-services/): Painting Services service details.
-- [Painting](https://pcwservices.com/services/painting/): Painting service details.
-- [Parking Structures](https://pcwservices.com/services/parking-structures/): Parking Structures service details.
-- [Planter Boxes](https://pcwservices.com/services/planter-boxes/): Planter Boxes service details.
-- [Podium Decks](https://pcwservices.com/services/podium-decks/): Podium Decks service details.
-- [Pool Spa](https://pcwservices.com/services/pool-spa/): Pool Spa service details.
-- [Repair History Tracking](https://pcwservices.com/services/repair-history-tracking/): Repair History Tracking service details.
-- [Roofing](https://pcwservices.com/services/roofing/): Roofing service details.
-- [Roofs Gutters](https://pcwservices.com/services/roofs-gutters/): Roofs Gutters service details.
-- [Sb 326 Repairs](https://pcwservices.com/services/sb-326-repairs/): Sb 326 Repairs service details.
-- [Spall Repairs](https://pcwservices.com/services/spall-repairs/): Spall Repairs service details.
-- [Structural Repairs](https://pcwservices.com/services/structural-repairs/): Structural Repairs service details.
-- [Stucco](https://pcwservices.com/services/stucco/): Stucco service details.
-- [Tile Paver Systems](https://pcwservices.com/services/tile-paver-systems/): Tile Paver Systems service details.
-- [Water Testing](https://pcwservices.com/services/water-testing/): Water Testing service details.
-- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/): Waterproofing Systems service details.
-- [Windows Doors](https://pcwservices.com/services/windows-doors/): Windows Doors service details.
-- [Windows Storefronts](https://pcwservices.com/services/windows-storefronts/): Windows Storefronts service details.
+- [Glendale Memorial](https://pcwservices.com/our-work/glendale-memorial/): Hospital project listing with 7 photos: Heart Center exterior, deep excavation, safety plate shoring, waterproofing and stamped concrete backfill.
+- [Hoag Hospital](https://pcwservices.com/our-work/hoag-hospital/): Hospital project listing with 3 photos of lobby floor protection, exposed framing and temporary plywood coverage during subfloor work.
+- [Lincoln Elementary](https://pcwservices.com/our-work/lincoln-elementary/): School project listing with 1 photo of a new concrete slab and modular bathroom unit.
+- [South Bay Adult School](https://pcwservices.com/our-work/south-bay-adult-school/): School project listing with 6 photos of concrete installation, walkways, stamped concrete and turf.
+- [Tulita Elementary](https://pcwservices.com/our-work/tulita-elementary/): School project listing with 3 photos of a new retaining wall, backfill placement and soil compaction.
+
+## Services: Project Services
+
+- [Below Grade Waterproofing](https://pcwservices.com/services/below-grade-waterproofing/): Excavation and shoring, positive and negative side systems, drainage and extended warranties for below-grade structures.
+- [Perimeter Fencing & Block Walls](https://pcwservices.com/services/block-walls/): Masonry block walls plus wood, vinyl, composite and wrought iron perimeter fencing, installed or repaired.
+- [Concrete Services](https://pcwservices.com/services/concrete/): Concrete flatwork, custom finishes, podium decks, structural, post-tension and spall repairs.
+- [Decking](https://pcwservices.com/services/decking/): Certified deck systems, deck-to-wall flashings, dry rot and structural repair, and extended warranties.
+- [Construction Defect Repair](https://pcwservices.com/services/defect-repair/): Plan-based building-envelope, structural and waterproofing defect reconstruction for community associations.
+- [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repair/): Emergency shoring plus repair or replacement of dry-rot framing, decks, railings, siding and trim.
+- [Emergency Services](https://pcwservices.com/services/emergency-services/): 24/7 roof tarping, sandbagging, water drenching and diversion, berm building, temporary shoring and ASTM leak detection.
+- [FRP Systems](https://pcwservices.com/services/frp-systems/): Carbon and glass fiber-reinforced polymer strengthening for concrete beams, columns and slabs.
+- [Highrise Specialists](https://pcwservices.com/services/high-rise-specialists/): Swing-stage certified crews for exterior repairs, façade maintenance equipment, amenity upgrades and waterproofing on occupied towers.
+- [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/): Common area, clubhouse, lobby, building facade, podium deck and office tenant improvement work.
+- [Interior Repairs](https://pcwservices.com/services/interior-repairs/): Water-damage restoration, drywall, finish carpentry, flooring and premium painting for interiors.
+- [Painting & Waterproof Coatings](https://pcwservices.com/services/painting/): Full exterior repaints, high-build acrylic and waterproof coatings, stucco patching and board color renderings.
+- [Parking Structures](https://pcwservices.com/services/parking-structures/): Concrete repair and replacement, epoxy injection, spall repair, waterproofing, drainage correction and traffic coatings.
+- [Planter Boxes](https://pcwservices.com/services/planter-boxes/): Removal and surface preparation, certified waterproofing systems, sub-drainage design and extended warranties.
+- [Podium Decks](https://pcwservices.com/services/podium-decks/): Topping-slab removal and replacement, spall repair, re-sloping, waterproofing, tile, paver and pedestal systems.
+- [Pool & Spa](https://pcwservices.com/services/pool-spa/): Pool and spa installation, replastering, coping replacement, pool vault waterproofing, fiberglass finishes and equipment.
+- [Roofing](https://pcwservices.com/services/roofing/): Leak inspection and repair, new flat and pitched roof systems, certified installers, gutters and maintenance programs.
+- [Spall Repairs](https://pcwservices.com/services/spall-repairs/): Unsound concrete removal, rebar repair and patching for decks, parking structures, exteriors, pool vaults and bridges.
+- [Structural Repairs](https://pcwservices.com/services/structural-repairs/): Emergency shoring, seismic retrofit, concrete and spall repair, FRP strengthening, waterproofing and wood replacement.
+- [Stucco](https://pcwservices.com/services/stucco/): New stucco applications, repair of cracked or damaged surfaces, custom finish coats, weep screed and flashing.
+- [Tile, Pavers & Raised Pedestal Systems](https://pcwservices.com/services/tile-paver-systems/): Tile, paver and pedestal finishes for entry drives, building entries, pool decks and podium decks.
+- [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/): Certified installers, positive and negative side systems, decks, podium decks, planters and below-grade waterproofing.
+- [Windows & Storefronts](https://pcwservices.com/services/windows-storefronts/): Replacement window and storefront assemblies, reglazing, building envelope integration and ASTM water testing.
+
+## Services: Property Services
+
+- [Common Area Components](https://pcwservices.com/services/common-area-components/): Exterior component repair and replacement, clubhouse renovations, shared common areas and phased capital improvement plans.
+- [Concrete Fences](https://pcwservices.com/services/concrete-fences/): Precast concrete fence panel replacement, post realignment, footing reinforcement, anti-graffiti coatings and joint caulking.
+- [Decking](https://pcwservices.com/services/decking-systems/): SB 326 and SB 721 deck repairs, dry rot and structural repairs, deck-to-wall flashings and maintenance programs.
+- [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/): Temporary shoring, structural component replacement, and deck and railing restoration for HOA and commercial properties.
+- [Exterior Repairs](https://pcwservices.com/services/exterior-repairs/): Siding and trim repairs, exterior doors, gates, vents and general carpentry for common elements.
+- [Flashing](https://pcwservices.com/services/flashing/): Custom sheet metal flashing for roof-to-wall transitions, deck edges, drip caps, counter-flashing and roof penetrations.
+- [Maintenance Programs](https://pcwservices.com/services/maintenance-programs/): Customized monthly maintenance programs with dedicated technicians, routine inspections and priority repair scheduling.
+- [Painting Services](https://pcwservices.com/services/painting-services/): Scheduled touch-up painting, iron railing refinishing, curb and fire-lane stenciling and clubhouse refresh work.
+- [Repair-History Tracking](https://pcwservices.com/services/repair-history-tracking/): Unit-by-unit digital repair logs, GPS-referenced photo archives, material and paint-code records and annual summaries.
+- [Roofs & Gutters](https://pcwservices.com/services/roofs-gutters/): Roof leak inspection and repair, new roof systems, certified installers, gutter cleaning and maintenance programs.
+- [SB 326 Repairs](https://pcwservices.com/services/sb-326-repairs/): Emergency shoring, framing and joist repair, guardrail and handrail repairs, deck-to-wall flashings and waterproofing replacement.
+- [Water Testing](https://pcwservices.com/services/water-testing/): ASTM water-intrusion testing for building envelopes, balcony, deck and roof leak detection, and written follow-up reports.
+- [Windows & Doors](https://pcwservices.com/services/windows-doors/): Window and door replacement, reglazing, building envelope integration and ASTM water testing and repair.
+
+## Using this site with an agent
+
+- Search the site: GET https://pcwservices.com/.well-known/search?q=your+query returns up to 10 matching public pages as Markdown, each with title, URL and excerpt. The endpoint advertises q through the Accept-Query header.
+- Get Markdown for any page: send the request header `Accept: text/markdown` to the page URL. The response is the Markdown mirror with `Content-Type: text/markdown`; HTML remains the default when Markdown is not requested. The pre-generated mirrors live under https://pcwservices.com/md/ and are what the middleware serves.
+- Machine interfaces: the search endpoint, Accept-based Markdown negotiation, sitemap.xml and this llms.txt are the sanctioned machine interfaces for this site. sitemap.xml lists all 53 public pages. Pages marked noindex are intentionally excluded from this file and the sitemap.

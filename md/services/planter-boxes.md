@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/planter-boxes/"
   title: "Planter Boxes | Project Services | PCW Contracting Services"
-  description: "Planter Boxes: Planter Boxes. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Planter box waterproofing for HOAs: complete removal and surface prep, certified waterproofing systems, sub-drainage design and extended warranty options."
 ---
 
 Project Services Division

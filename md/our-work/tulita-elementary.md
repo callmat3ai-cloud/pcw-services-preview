@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/our-work/tulita-elementary/"
   title: "Tulita Elementary | PCW Contracting Services"
-  description: "PCW portfolio entry for Tulita Elementary. Contact PCW for project-specific scope and photography."
+  description: "Tulita Elementary project listing: 3 photos showing a new retaining wall, backfill placement and soil compaction from PCW's school-site crews."
 ---
 
 # Tulita Elementary
@@ -35,6 +35,18 @@ For descriptions of PCW's capabilities, visit the service directories. These des
 Project Services
 Property Services
 All school and hospital entries
+## Project Photos
+
+### Tulita Elementary on the job
+
+1 completed project and 3 photos from our school-site crews. Select any photo to open it full size.
+
+#### Tulita Elementary
+
+- New retaining wall along the school grounds
+- Backfill placed behind the retaining wall
+- Soil compaction over the backfilled wall
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

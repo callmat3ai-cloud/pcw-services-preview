@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/our-work/lincoln-elementary/"
   title: "Lincoln Elementary | PCW Contracting Services"
-  description: "PCW portfolio entry for Lincoln Elementary. Contact PCW for project-specific scope and photography."
+  description: "Lincoln Elementary project listing: 1 photo of a new concrete slab and modular bathroom unit from PCW's school-site crews. Project details on request."
 ---
 
 # Lincoln Elementary
@@ -35,6 +35,16 @@ For descriptions of PCW's capabilities, visit the service directories. These des
 Project Services
 Property Services
 All school and hospital entries
+## Project Photos
+
+### Lincoln Elementary on the job
+
+1 completed project and 1 photos from our school-site crews. Select any photo to open it full size.
+
+#### Lincoln Elementary
+
+- New concrete slab and modular bathroom unit
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

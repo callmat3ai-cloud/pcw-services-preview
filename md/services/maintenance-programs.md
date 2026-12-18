@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/maintenance-programs/"
   title: "Maintenance Programs | Property Services | PCW Contracting Services"
-  description: "Maintenance Programs: Maintenance Programs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Monthly maintenance programs for HOAs: dedicated technicians, routine inspections, priority repair scheduling, and deck and roof preventive maintenance."
 ---
 
 Property Services Division

@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/waterproofing-systems/"
   title: "Waterproofing Systems | Project Services | PCW Contracting Services"
-  description: "Waterproofing Systems: Waterproofing Systems. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Waterproofing systems for HOAs and commercial buildings: certified installers, positive and negative side systems, decks, podium decks, planters, below grade."
 ---
 
 Project Services Division

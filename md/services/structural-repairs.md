@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/structural-repairs/"
   title: "Structural Repairs | Project Services | PCW Contracting Services"
-  description: "Structural Repairs: Structural Repairs. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Structural repairs for HOAs: emergency shoring, seismic retrofit, concrete and spall repair, FRP strengthening, waterproofing and wood replacement."
 ---
 
 Project Services Division
@@ -61,6 +61,18 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Structural Repairs on the job
+
+1 completed project and 3 photos from our structural crews. Select any photo to open it full size.
+
+#### Rossmoor Chateau
+
+- Pool and spa vault opened for the rebuild
+- Steel reinforcement set around the vault
+- Pool deck slab replaced
 
 Ready to Discuss Your Property?
 

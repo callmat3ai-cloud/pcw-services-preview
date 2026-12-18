@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/podium-decks/"
   title: "Podium Decks | Project Services | PCW Contracting Services"
-  description: "Podium Decks: Podium Decks. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Podium deck repair and replacement: topping slab removal, spall repair, re-sloping, waterproofing, tile, paver or pedestal systems, and colored concrete."
 ---
 
 Project Services Division
@@ -61,6 +61,21 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Podium Decks on the job
+
+1 completed project and 6 photos from our podium-deck crews. Select any photo to open it full size.
+
+#### La Tour
+
+- Original podium deck before the rebuild
+- Topping slab being demolished
+- Bare podium deck once the slab is off
+- Finished podium deck with fireplace seating
+- Podium deck seating and planted borders
+- Podium deck lounge beside the glass doors
 
 Ready to Discuss Your Property?
 

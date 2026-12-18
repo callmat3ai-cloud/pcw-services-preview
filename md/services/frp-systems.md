@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/frp-systems/"
   title: "FRP Systems | Project Services | PCW Contracting Services"
-  description: "Advanced carbon and glass fiber-reinforced polymer systems for concrete beam strengthening and load reinforcement. Licensed general contractor #699611 serving Southern California HOAs and commercial properties."
+  description: "FRP systems for concrete strengthening: carbon and glass fiber-reinforced polymer for beams, columns and slabs, with surface prep and protective coatings."
 ---
 
 Service Hero Header

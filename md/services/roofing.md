@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/roofing/"
   title: "Roofing | Project Services | PCW Contracting Services"
-  description: "Roofing: Roofing. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Roofing for Southern California HOAs and commercial properties: leak inspection and repair, new flat and pitched roof systems, gutters and maintenance programs."
 ---
 
 Project Services Division
@@ -60,6 +60,17 @@ Or Call (949) 548-9969
 - [Waterproofing Systems](https://pcwservices.com/services/waterproofing-systems/)
 - [Concrete Services](https://pcwservices.com/services/concrete/)
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
+
+## Project Photos
+
+### Roof Replacement on the job
+
+1 completed project and 2 photos from our roofing crews. Select any photo to open it full size.
+
+#### Diplomat
+
+- Reroof project across the building roof
+- Reroof material staged on the roof
 
 Ready to Discuss Your Property?
 

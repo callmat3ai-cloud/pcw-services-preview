@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/our-work/south-bay-adult-school/"
   title: "South Bay Adult School | PCW Contracting Services"
-  description: "PCW portfolio entry for South Bay Adult School. Contact PCW for project-specific scope and photography."
+  description: "South Bay Adult School project listing: 6 photos of concrete installation, walkways, stamped concrete and turf from PCW's school-site crews."
 ---
 
 # South Bay Adult School
@@ -35,6 +35,24 @@ For descriptions of PCW's capabilities, visit the service directories. These des
 Project Services
 Property Services
 All school and hospital entries
+## Project Photos
+
+### South Bay Adult School on the job
+
+2 completed projects and 6 photos from our school-site crews. Select any photo to open it full size.
+
+#### South Bay Adult School — Concrete
+
+- Concrete installation under way at the school
+- Crews finishing the new concrete surface
+- New concrete walkway completed
+
+#### South Bay Adult School — Stamped Concrete & Turf
+
+- Stamped concrete and turf work at the school
+- Stamped concrete pattern set beside the turf
+- Turf laid alongside the stamped concrete
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

@@ -6,7 +6,7 @@ agent:
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/windows-storefronts/"
   title: "Windows & Storefronts | Project Services | PCW Contracting Services"
-  description: "Windows & Storefronts: Windows & Storefronts. Licensed general contractor #699611 serving Southern California HOAs and commercial properties since 1989."
+  description: "Window and storefront systems for commercial buildings and HOAs: replacement assemblies, reglazing, envelope integration and ASTM water testing and repair."
 ---
 
 Project Services Division
