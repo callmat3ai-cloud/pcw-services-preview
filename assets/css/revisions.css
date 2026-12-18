@@ -672,10 +672,12 @@ html,body {overflow-x:clip;}
       Measured at 1440: home 9849-10259px oscillating -> 10259px constant;
       /testimonials/ 2407-3801px -> 3801px constant, both identical to HEAD.
    -------------------------------------------------------------------------- */
-@media (min-width: 821px) {
-    .review-carousel.is-active > .review-track {
-        height: auto !important;
-    }
+/* The track height is set by review-preview.js to the tallest card in the
+   currently visible group, so the section has no dead band beneath the cards.
+   Height is transitioned so advancing the carousel grows/shrinks the row
+   smoothly instead of snapping. */
+.review-carousel.is-active > .review-track {
+    transition: transform .6s cubic-bezier(.4,0,.2,1), height .45s ease;
 }
 
 /* Review controls and requested heading accents */
