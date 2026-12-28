@@ -72,24 +72,24 @@ Or Call (949) 548-9969
 
 - Exterior deck and railing project
 - Pedestrian canopy at Shoreline Gateway
-- BMU basket at the building facade
-- Crews working at height on the facade
+- BMU basket from the rooftop
+- Crews working at the balcony deck edge
 - Crews working at the 17th floor
-- Harnessed worker at the rooftop edge
-- Worker leaning out over the roof edge
+- FRP installation at the deck edge
+- Harnessed worker installing FRP
 - Crews laying out the FRP panels
-- Crews installing FRP on the facade
+- Crews installing FRP from swing stage
 
 #### Harbor Place Tower
 
-- Exterior wall coating across the tower
+- High-rise exterior wall coating project
 - Suspended platform at the tower facade
 
 #### 255 Grand
 
-- Deck and railing project at the tower
-- Canopy protection over the project walkway
-- Decking, railing and spall repairs combined
+- Deck, railing & concrete spall project
+- Canopy protection - pedestrian sidewalk
+- Repair work in progress
 
 #### 601 Lido
 
@@ -97,10 +97,10 @@ Or Call (949) 548-9969
 
 #### Diplomat
 
-- 17 story lift set against the tower
-- Lift platform raised at the tower facade
-- Facade maintenance equipment being installed
-- Roof-top catwalk above the tower
+- 17 story lift on Wilshire
+- Oversized crane staged on Wilshire
+- Material delivery & debris removal
+- Roof-top catwalk installation
 - Maintenance system installation at the roof
 
 Ready to Discuss Your Property?

@@ -74,16 +74,16 @@ Or Call (949) 548-9969
 #### Parking Structure
 
 - Spall repairs across the parking structure
-- Concrete spall removal at the slab edge
+- Concrete spall removal
 - Spall removal where the floor failed
 - Exposed and rusted rebar in the slab
 - Spall areas cleaned and ready for repair
 
 #### FRP Installation
 
-- Suspended platform at the building facade
-- Crews in protective gear on the platform
-- Working platform along the building face
+- Swing stage access to the balcony decks
+- Protective gear and safety harnesses
+- FRP installation at the deck edge
 
 Ready to Discuss Your Property?
 

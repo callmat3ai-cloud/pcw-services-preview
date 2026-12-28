@@ -62,6 +62,24 @@ Or Call (949) 548-9969
 - [Pool & Spa](https://pcwservices.com/services/pool-spa/)
 - [Aesthetic Upgrades](https://pcwservices.com/services/interior-remodel/)
 
+## Property Services Photos
+
+### Waterproofing Systems on the job
+
+3 completed projects and 3 photos from our property services crews. Select any photo to open it full size.
+
+#### Planter Waterproofing
+
+- Planter waterproofing preparation
+
+#### Foundation Wall
+
+- Negative-side waterproofing system
+
+#### Epoxy Flooring
+
+- Epoxy floor installation
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

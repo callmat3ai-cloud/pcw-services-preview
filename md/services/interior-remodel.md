@@ -71,7 +71,7 @@ Or Call (949) 548-9969
 #### La Tour
 
 - Clubhouse demolition in progress
-- Custom ceiling frame going in
+- Custom ceiling metal frame installation
 - Clubhouse ceiling finished
 - Bar and counter top build
 - Finished clubhouse bar
@@ -79,23 +79,23 @@ Or Call (949) 548-9969
 
 #### Beachwalk
 
-- Clubhouse kitchen and island seating
-- Kitchen beneath the exposed timber trusses
+- Complete clubhouse kitchen remodel
+- Clubhouse remodel complete
 
 #### Blair House
 
-- Recreation deck stripped before the rebuild
+- Roof-top common area demolition
 - Roof-top pool, tennis court and terrace
 
 #### Wilshire Westholme
 
-- Roof-top amenity terrace with seating
-- Roof-top pavers beside the outdoor seating
-- Grated running track across the roof deck
+- High Rise roof-top amenity installation
+- Running track, pavers, and seating
+- Perimeter running track installation
 
 #### Harbor Place Tower
 
-- Wall coating over the entire building
+- High-rise exterior wall coating installation
 
 #### Aqua
 

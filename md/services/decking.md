@@ -87,10 +87,10 @@ Or Call (949) 548-9969
 
 #### Roof Top Private Deck
 
-- Existing roof-top decking before removal
-- Roof-top deck boards coming up
+- Midrise roof-top decking project
+- Deck system removal
 - New roof-top deck system installed
-- Tear-off across the private roof deck
+- Existing private roof-top deck
 - Private roof-top deck rebuilt
 
 #### Custom Acrylic Deck System
@@ -99,7 +99,43 @@ Or Call (949) 548-9969
 
 #### Sport Court & Surrounding Deck
 
-- New sport court with the surrounding deck
+- Custom acrylic pickleball court and deck
+
+## Property Services Photos
+
+### Deck Maintenance on the job
+
+7 completed projects and 9 photos from our property services crews. Select any photo to open it full size.
+
+#### New deck system
+
+- New tile pattern deck system
+- New deck systems throughout the association
+
+#### Dry rot replacement
+
+- Wood deck removal with dry rot repairs
+
+#### Redwood deck
+
+- New redwood deck and railing
+
+#### Stairs and railing
+
+- New stair and handrail installation
+
+#### New deck
+
+- New deck and perimeter wall
+
+#### Deck work
+
+- Deck and flashing in progress
+- Deck installation in progress
+
+#### Custom deck
+
+- New custom deck finish
 
 Ready to Discuss Your Property?
 

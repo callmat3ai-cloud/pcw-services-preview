@@ -44,8 +44,8 @@ All school and hospital entries
 #### Glendale Memorial Hospital
 
 - Heart Center exterior elevation
-- Excavation 24 feet deep beside the building
-- Safety plate shoring holding the excavation
+- Excavation - 24 feet deep
+- Safety plate shoring with soldier piles
 - Welding the safety plate shoring in place
 - Excavation depth with the wall face prepped
 - Waterproof system installed on the wall

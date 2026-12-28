@@ -69,18 +69,18 @@ Or Call (949) 548-9969
 #### Indigo
 
 - Major dry rot and painting project
-- Dry rot repairs exposed on the framing
+- Beam replacement at the walkway deck
 
 #### Ardmore
 
-- Scaffolding across the building entrance
+- Dry rot, railing & decking project
 - Scaffolding and mesh along the street facade
-- Scaffolding around the courtyard elevations
+- Safety barrier & netting at the walkways
 
 #### Esplanade Sunset
 
-- Timber scaffolding over the front elevation
-- Balcony openings reopened as repairs proceed
+- Safety shoring and dry rot removal
+- Beam replacement and railing rebuild
 - Completed dry rot, deck and railing project
 
 #### Heather Village
@@ -94,13 +94,13 @@ Or Call (949) 548-9969
 
 #### Meadowood
 
-- Siding replacement at the building sign
-- Siding work from the corner of the building
+- Second story siding replacement
+- Siding work continues
 
 #### Dry Rot Stair Repair
 
-- Dry rot opened at the stair framing
-- Dry rot exposed beside the stairs
+- Dry rot stairs - treads & risers
+- Water intrusion and dry rot issues
 - Stairs rebuilt after the dry rot repair
 
 Ready to Discuss Your Property?

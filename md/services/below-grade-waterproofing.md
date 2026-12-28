@@ -70,16 +70,16 @@ Or Call (949) 548-9969
 
 #### Mirabella
 
-- Wilshire planter opened for the excavation
+- Wilshire planter - soil excavation
 - Concrete planter surfaces prepped for coating
 - Waterproofing applied inside the planter
-- Completed Wilshire planter with new coating
+- Completed planter with new landscape
 
 #### Aqua
 
-- Crews working beside the exposed channel
-- Curved channel cut back to expose the piping
-- Finished planters beside the building
+- Excavated planter and surface prep
+- Waterproofing installation in the planter
+- Completed planters with landscape
 
 Ready to Discuss Your Property?
 

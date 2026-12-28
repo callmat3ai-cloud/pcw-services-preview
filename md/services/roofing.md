@@ -69,8 +69,8 @@ Or Call (949) 548-9969
 
 #### Diplomat
 
-- Reroof project across the building roof
-- Reroof material staged on the roof
+- High-rise reroof project
+- Roof material craned to the roof
 
 Ready to Discuss Your Property?
 

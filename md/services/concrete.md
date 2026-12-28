@@ -70,13 +70,13 @@ Or Call (949) 548-9969
 
 #### Mirabella Stairs
 
-- Original Wilshire stairs before the rebuild
-- Concrete stairs rebuilt on the original line
+- Original Wilshire stair before replacement
+- Concrete installation in progress
 - Completed Wilshire stairs with new finish
 
 #### SAG-AFTRA Building
 
-- Concrete project across the building
+- Roof-top concrete walkway project
 - Concrete pumped up to the roof of the building
 - Concrete hose run through the top-floor hallways
 - Concrete route past the Meryl Streep Center
@@ -100,8 +100,27 @@ Or Call (949) 548-9969
 #### Mirabella Common Area
 
 - Original common area before removal
-- Common area and driveway taken out
+- Common area and driveway demolition
 - New common area and drive ramp
+
+## Property Services Photos
+
+### Concrete Services on the job
+
+3 completed projects and 4 photos from our property services crews. Select any photo to open it full size.
+
+#### Concrete planter
+
+- Concrete planter installation
+
+#### Commercial property
+
+- Commercial property concrete replacement
+
+#### Sidewalk
+
+- New sidewalk installation
+- New sidewalk installation
 
 Ready to Discuss Your Property?
 

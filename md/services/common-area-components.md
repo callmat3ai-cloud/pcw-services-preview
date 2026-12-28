@@ -60,6 +60,34 @@ Or Call (949) 548-9969
 - [Decking](https://pcwservices.com/services/decking-systems/)
 - [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/)
 
+## Property Services Photos
+
+### Exterior & Common Areas on the job
+
+5 completed projects and 7 photos from our property services crews. Select any photo to open it full size.
+
+#### Club House
+
+- Clubhouse remodel in progress
+- Clubhouse remodel complete
+
+#### Bridge
+
+- Bridge rebuild in progress
+- Bridge rebuild complete
+
+#### Park Bench
+
+- Park bench installation
+
+#### Exterior Wall
+
+- Exterior wall water intrusion repair
+
+#### Siding Replacement
+
+- Association siding installation
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

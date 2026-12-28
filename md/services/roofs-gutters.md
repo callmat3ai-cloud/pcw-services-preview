@@ -61,6 +61,20 @@ Or Call (949) 548-9969
 - [Decking](https://pcwservices.com/services/decking-systems/)
 - [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/)
 
+## Property Services Photos
+
+### Roof Repair & Maintenance on the job
+
+2 completed projects and 2 photos from our property services crews. Select any photo to open it full size.
+
+#### Roof Repair
+
+- Tile roof leak repair
+
+#### Reroofing
+
+- Flat roof installation in progress
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

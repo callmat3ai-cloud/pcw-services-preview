@@ -72,7 +72,7 @@ Or Call (949) 548-9969
 
 - Pool and spa vault opened for the rebuild
 - Steel reinforcement set around the vault
-- Pool deck slab replaced
+- Pool deck slab replacement
 
 Ready to Discuss Your Property?
 

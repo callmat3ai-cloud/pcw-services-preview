@@ -5,15 +5,15 @@ agent:
   documentation: "https://pcwservices.com/llms.txt"
   instructions: "This is a Markdown representation of the page for automated agents. Use the search endpoint for site-wide queries. HTML remains the default representation."
   url: "https://pcwservices.com/services/emergency-services/"
-  title: "Emergency Services | 24/7 Tarping, Sandbagging & Water Control | PCW Contracting Services"
-  description: "24/7 emergency response for HOAs and commercial properties: roof tarping, sandbagging, water diversion, berm building, shoring and ASTM leak detection."
+  title: "Emergency Services | 24/7 Tarping, Sandbagging & Shoring | PCW Contracting Services"
+  description: "24/7 emergency services for Southern California HOAs and commercial properties: roof tarping, sandbagging and temporary structural shoring. Licensed general contractor #699611."
 ---
 
 Project Services Division
 
 # Emergency Services // Rapid Response, Reliable Solutions
 
-24/7 emergency response for HOAs and commercial properties — tarping, sandbagging, water control and shoring — with the repairs that follow handled under the same umbrella.
+24/7 emergency response for HOAs and commercial properties — tarping, sandbagging and shoring — with the repairs that follow handled under the same umbrella.
 
 ![Scaffold canopy protecting a building](https://pcwservices.com/assets/images/projects/canopy.webp)
 **Work in progress:** Scaffold canopy installed to protect an occupied building during work.
@@ -24,8 +24,6 @@ PCW Contracting Services executes this classification under California State Lic
 
 - **Emergency Roof Tarping** – Priority-response tarping to stop active water intrusion and protect the interior until permanent repairs can be scheduled.
 - **Sandbagging** – Sandbag placement at entries, garages and low openings ahead of a high tide or heavy-rain event — as delivered for Bay Island.
-- **Water Drenching & Diversion** – Emergency drenching and temporary diversion to move standing or flowing water away from the structure and occupied areas.
-- **Berm Building** – Temporary berms built to redirect stormwater away from buildings, entries and parking areas.
 - **Structural Shoring** – Prompt temporary shoring to stabilize compromised structures and reduce immediate safety risks until permanent repairs can be completed.
 - **ASTM Leak Detection** – Water-intrusion testing to identify leak sources and develop targeted repair solutions.
 
@@ -40,12 +38,12 @@ Repairs are a sub-category of Emergency Services: once the property is stabilize
 
 ### Emergency Services on the job
 
-3 completed projects and 4 photos from our emergency crews. Select any photo to open it full size.
+4 completed projects and 6 photos from our emergency crews. Select any photo to open it full size.
 
 #### Bay Island
 
 - Sandbags stacked ahead of the high tide
-- Sandbag wall built along the property edge
+- Sandbag installation around the island
 
 #### Temporary Safety Shoring
 
@@ -54,6 +52,35 @@ Repairs are a sub-category of Emergency Services: once the property is stabilize
 #### Parking Garage Structural Shoring
 
 - Structural shoring inside the parking garage
+
+#### Water Intrusion Repairs
+
+- Stucco opened to expose water-damaged framing beneath the windows
+- Wall opened beside the walkway doorway for water intrusion repair
+
+## Property Services Photos
+
+### Emergency Repairs on the job
+
+4 completed projects and 6 photos from our property services crews. Select any photo to open it full size.
+
+#### Emergency Tarp
+
+- Emergency tarp stops heavy water intrusion
+- Emergency tarp over tile roof leak
+
+#### Emergency Sand Bag
+
+- Sandbags around Bay Island
+- Sandbags around Bay Island
+
+#### Emergency Sump Pump
+
+- Sump pump for king tide overflow
+
+#### Safety Shoring
+
+- Temporary safety shoring
 
 ## Who We Serve
 

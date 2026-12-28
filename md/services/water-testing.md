@@ -57,6 +57,17 @@ Or Call (949) 548-9969
 - [Decking](https://pcwservices.com/services/decking-systems/)
 - [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/)
 
+## Property Services Photos
+
+### Water Testing on the job
+
+1 completed project and 2 photos from our property services crews. Select any photo to open it full size.
+
+#### Water Testing
+
+- Water testing at the reported window leak
+- Water testing around the stucco
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

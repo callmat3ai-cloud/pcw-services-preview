@@ -76,8 +76,8 @@ Or Call (949) 548-9969
 
 #### Blair House
 
-- Roof-top pool and pavers over the parking structure
-- Roof-top recreation area rebuilt
+- Roof-top pool, spa & paver installation
+- Roof-top recreation area rebuild
 - Pool, spa, pavers and planters finished
 
 #### International Tower
@@ -86,7 +86,7 @@ Or Call (949) 548-9969
 
 #### Pool Finish Installation
 
-- Pool finish installation in the shell
+- Pool finish and tile installation
 
 Ready to Discuss Your Property?
 

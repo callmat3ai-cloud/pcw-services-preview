@@ -70,14 +70,14 @@ Or Call (949) 548-9969
 
 #### Hillside Terrace
 
-- New concrete floor in the parking structure
-- Rebar set and concrete poured
+- Parking structure - concrete floor removal
+- Rebar set with concrete installation
 - Finished concrete floor in the structure
 
 #### Parking Garage
 
-- Structural safety shoring at the garage
-- Spall repairs across the structure
+- Structural safety shoring in the garage
+- Ceiling spall areas exposed
 
 Ready to Discuss Your Property?
 

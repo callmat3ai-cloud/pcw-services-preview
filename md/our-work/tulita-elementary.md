@@ -45,7 +45,7 @@ All school and hospital entries
 
 - New retaining wall along the school grounds
 - Backfill placed behind the retaining wall
-- Soil compaction over the backfilled wall
+- Soil compaction with backfill
 
 Ready to Discuss Your Property?
 

@@ -74,8 +74,40 @@ Or Call (949) 548-9969
 
 #### Beachwalk
 
-- Block wall running along the perimeter
-- Block wall entry beside the street
+- Block wall installation at the entry
+- Block wall installation at the entry
+
+## Property Services Photos
+
+### Fencing & Masonry on the job
+
+6 completed projects and 8 photos from our property services crews. Select any photo to open it full size.
+
+#### Fence Repair
+
+- Fence repair & painting
+- Fence repair & painting
+
+#### New Fence
+
+- New fence installation
+
+#### Block Wall
+
+- New block wall installation
+
+#### Wrought Iron Fence
+
+- Wrought iron fence installation
+
+#### Split Rail Fence
+
+- Split rail fence installation
+
+#### Railing Repair
+
+- Damaged railing repair
+- Damaged railing repair complete
 
 Ready to Discuss Your Property?
 

@@ -60,6 +60,28 @@ Or Call (949) 548-9969
 - [Decking](https://pcwservices.com/services/decking-systems/)
 - [Below Grade Waterproofing](https://pcwservices.com/services/below-grade-waterproofing/)
 
+## Property Services Photos
+
+### Dry Rot Repairs on the job
+
+4 completed projects and 4 photos from our property services crews. Select any photo to open it full size.
+
+#### Stair replacement
+
+- Dry rot stair replacement
+
+#### Deck & railing
+
+- Total deck and railing rebuild
+
+#### Deck Posts
+
+- Deck post and footing replacement
+
+#### Building exterior
+
+- Exterior dry rot repairs
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW

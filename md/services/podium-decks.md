@@ -72,10 +72,10 @@ Or Call (949) 548-9969
 
 - Original podium deck before the rebuild
 - Topping slab being demolished
-- Bare podium deck once the slab is off
+- Podium deck prepped for waterproofing
 - Finished podium deck with fireplace seating
-- Podium deck seating and planted borders
-- Podium deck lounge beside the glass doors
+- Podium seating and planter boxes
+- Podium deck adjacent to clubhouse
 
 Ready to Discuss Your Property?
 

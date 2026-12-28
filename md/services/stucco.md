@@ -68,13 +68,27 @@ Or Call (949) 548-9969
 
 #### Stucco Restoration
 
-- New building paper and lath on the wall
+- New building paper and lath installation
 - Scratch coat over the new lath
 - Completed stucco restoration
 
 #### Hollywood Regis
 
 - Stucco and window repairs on the building
+
+## Property Services Photos
+
+### Stucco on the job
+
+1 completed project and 5 photos from our property services crews. Select any photo to open it full size.
+
+#### Stucco Repair
+
+- Stucco & flashing installation
+- Stucco - partial completion
+- Stucco blend into existing
+- Stucco and flashing in progress
+- Smooth coat stucco in progress
 
 Ready to Discuss Your Property?
 

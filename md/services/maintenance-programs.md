@@ -59,6 +59,19 @@ Or Call (949) 548-9969
 - [Decking](https://pcwservices.com/services/decking-systems/)
 - [Dry Rot Repairs](https://pcwservices.com/services/dry-rot-repairs/)
 
+## Property Services Photos
+
+### Property Maintenance Programs on the job
+
+1 completed project and 4 photos from our property services crews. Select any photo to open it full size.
+
+#### Property Maintenance
+
+- Small handrail installation
+- Safety painting on steps
+- Safety striping on steps
+- Parking & identification painting
+
 Ready to Discuss Your Property?
 
 ## Schedule a Property Walkthrough with PCW
