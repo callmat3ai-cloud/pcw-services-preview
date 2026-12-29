@@ -231,6 +231,7 @@ View all Property Services
 
 The layman’s guide and resource for construction information, building components, and practical guides.
 
+![Emergency tarp secured over a leaking roof ahead of a Southern California storm](https://pcwservices.com/assets/images/guides/guide-new-years-storm.webp) New Year's Storm Prep What the National Weather Service expects Dec 30–Jan 2 — and what owners, boards and residents should do before, during and after. Read Guide
 ![Sandbags and protective sheeting along a waterfront walkway during El Niño storm preparation](https://pcwservices.com/assets/images/guides/guide-el-nino-prep.webp) El Niño Prep Get pre-approval limits, tarp authority and one trusted vendor in place before the 2026–27 storms. Read Guide
 ![Temporary tarp secured over a residential roof to stop heavy water intrusion](https://pcwservices.com/assets/images/guides/guide-surviving-el-nino.webp) Surviving El Niño Triage leak reports, keep residents informed and protect your staff when work orders surge. Read Guide
 ![PCW Contracting Services office in Costa Mesa](https://pcwservices.com/assets/images/guides/guide-what-a-vendor-needs.webp) What a Vendor Needs The details every work order needs, plus two extras for emergencies, with a copy-and-paste template. Read Guide
