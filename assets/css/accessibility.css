@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Accessibility widget — self-hosted, no third-party script.
+   Floating button bottom-right + small panel. All rules are scoped to
+   .pcw-a11y / html[data-a11y-*] so nothing else on the site changes.
+   ========================================================================== */
+
+.pcw-a11y-toggle {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9000;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2px solid #fbbf24;
+    background: #0a192f;
+    color: #fbbf24;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .35);
+    padding: 0;
+}
+.pcw-a11y-toggle:hover { background: #16325c; }
+.pcw-a11y-toggle:focus-visible { outline: 3px solid #fbbf24; outline-offset: 3px; }
+.pcw-a11y-toggle svg { width: 26px; height: 26px; display: block; }
+
+.pcw-a11y-panel {
+    position: fixed;
+    right: 16px;
+    bottom: 76px;
+    z-index: 9000;
+    width: min(300px, calc(100vw - 32px));
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+    background: #ffffff;
+    color: #14213a;
+    border: 1px solid #cdd7e4;
+    border-radius: 12px;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, .35);
+    padding: 16px 16px 14px;
+    font-family: var(--font-body, "DM Sans", system-ui, sans-serif);
+    font-size: 15px;
+    line-height: 1.4;
+}
+.pcw-a11y-panel[hidden] { display: none; }
+
+.pcw-a11y-panel-head { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.pcw-a11y-close {
+    border:0; background:transparent; cursor:pointer; padding:0; border-radius:6px;
+    width:44px; height:44px; display:inline-flex; align-items:center; justify-content:center;
+    font-size:24px; line-height:1; color:#14213a;
+}
+.pcw-a11y-close:hover { background:#eaf1f9; }
+.pcw-a11y-close:focus-visible { outline:3px solid #fbbf24; outline-offset:2px; }
+.pcw-a11y-panel h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0a192f;
+    letter-spacing: 0;
+    text-transform: none;
+    font-family: var(--font-body, "DM Sans", system-ui, sans-serif);
+}
+.pcw-a11y-panel .pcw-a11y-note { margin: 4px 0 12px; font-size: 13.5px; color: #4a5a70; }
+
+.pcw-a11y-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 0;
+    border-top: 1px solid #e6edf5;
+}
+.pcw-a11y-row:first-of-type { border-top: 0; }
+.pcw-a11y-label { font-size: 14.5px; color: #14213a; }
+
+.pcw-a11y-btn {
+    border: 1px solid #b9c6d8;
+    background: #f4f8fc;
+    color: #0a192f;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    min-height: 44px;
+}
+.pcw-a11y-btn:hover { background: #e6effa; }
+.pcw-a11y-btn[aria-pressed="true"] { background: #0a192f; color: #fff; border-color: #0a192f; }
+.pcw-a11y-btn:focus-visible { outline: 3px solid #fbbf24; outline-offset: 2px; }
+
+.pcw-a11y-sizes { display: inline-flex; gap: 6px; }
+.pcw-a11y-sizes .pcw-a11y-btn { min-width: 44px; }
+
+.pcw-a11y-reset {
+    margin-top: 10px;
+    width: 100%;
+    background: #fff7e6;
+    border-color: #f0c96a;
+    color: #6b4a00;
+}
+.pcw-a11y-reset:hover { background: #fdeecb; }
+
+/* ---------- the effects themselves ---------- */
+html[data-a11y-text="1"] { font-size: 112.5%; }
+html[data-a11y-text="2"] { font-size: 125%; }
+html[data-a11y-text="3"] { font-size: 140%; }
+
+html[data-a11y-contrast="1"] body {
+    filter: contrast(1.22) saturate(1.15);
+}
+html[data-a11y-contrast="1"] a:not(.btn):not(.pcw-a11y-btn) {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+html[data-a11y-links="1"] a {
+    text-decoration: underline !important;
+    text-underline-offset: 3px;
+}
+
+html[data-a11y-motion="1"] *,
+html[data-a11y-motion="1"] *::before,
+html[data-a11y-motion="1"] *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+}
+
+@media (max-width: 480px) {
+    .pcw-a11y-toggle { right: 12px; bottom: 12px; width: 44px; height: 44px; }
+    .pcw-a11y-panel { right: 12px; bottom: 66px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pcw-a11y-toggle, .pcw-a11y-btn { transition: none; }
+}
